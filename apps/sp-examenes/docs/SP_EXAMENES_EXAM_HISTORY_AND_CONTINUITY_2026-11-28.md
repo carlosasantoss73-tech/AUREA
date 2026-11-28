@@ -82,3 +82,31 @@ Referencias:
 - No fusionar PRs ni desplegar el producto como consecuencia de este registro documental.
 
 **Conclusión:** el código y varios documentos técnicos de SP EXÁMENES sí están en AUREA, pero el archivo histórico íntegro de los tres exámenes no está demostrado. Este registro deja constancia explícita de esa brecha para que el siguiente chat continúe sin asumir que el material está completo.
+
+
+## 7. Cómo recuperar este material desde GitHub
+
+### Desde el navegador (sin programar)
+
+1. Ingresar a https://github.com/carlosasantoss73-tech/AUREA
+2. Abrir **Pull requests** y buscar el PR **#253**: https://github.com/carlosasantoss73-tech/AUREA/pull/253
+3. Abrir la pestaña **Files changed** para leer el documento de continuidad.
+4. Para ver el inventario histórico parcial, abrir PR **#239** y localizar `apps/sp-examenes/test-data/historical-exam-inventory.json`.
+5. En la vista de un archivo, usar **Raw** para leerlo como texto o **Download raw file** si aparece esa opción. También se puede abrir el archivo y copiar su contenido.
+6. Para descargar una copia del repositorio completo, ir a la página principal del repositorio, pulsar **Code → Download ZIP**. Esto descarga el contenido de la rama por defecto; los documentos que solo están en PRs abiertos/draft pueden no estar incluidos. Para esos, abrir el PR y usar el enlace de la rama o el archivo individual.
+
+### Enlace directo al documento de continuidad
+
+https://github.com/carlosasantoss73-tech/AUREA/blob/docs/sp-examenes-continuity-exams-2026-11-28/apps/sp-examenes/docs/SP_EXAMENES_EXAM_HISTORY_AND_CONTINUITY_2026-11-28.md
+
+### Prompt para recuperar continuidad en un chat nuevo
+
+Copia este texto al iniciar el nuevo chat:
+
+> Vamos a continuar SP EXÁMENES. Antes de responder o ejecutar cambios, consulta el repositorio GitHub `carlosasantoss73-tech/AUREA` y recupera:
+> 1. PR #253 y el documento `apps/sp-examenes/docs/SP_EXAMENES_EXAM_HISTORY_AND_CONTINUITY_2026-11-28.md`.
+> 2. PR #239 y `apps/sp-examenes/test-data/historical-exam-inventory.json`.
+> 3. PRs #238, #240, #241 y #252 para conocer el estado técnico, sin asumir que están fusionados o desplegados.
+>
+> No reconstruyas preguntas ausentes ni conviertas resúmenes históricos en respuestas verificadas. Distingue evidencia original, reporte del usuario, inferencia y verificación normativa. Mantén separados los exámenes preparatorio, precontractual y contractual. Para cada pregunta conserva imagen/texto literal, opciones, respuesta emitida, respuesta verificada, artículo, versión normativa, fuente oficial, fecha y estado. No muestres una respuesta como validada si no está contrastada. No fusiones PRs, no despliegues ni cambies secretos sin autorización específica. Continúa desde el estado real del repositorio y reporta RESULTADO, EVIDENCIA, DECISIÓN, APRENDIZAJE, ADAPTACIÓN y SIGUIENTE ACCIÓN.
+
