@@ -1,0 +1,179 @@
+# SP EXÁMENES — auditoría contractual y protocolo por captura
+
+**Fecha de corte:** 2026-11-29  
+**Base:** main, commit a3c060ed758a94e3dfc43fab12d97e9e67cb6f60.  
+**Estado:** matriz provisional. Ninguna letra queda plenamente verificada sin el enunciado y las opciones originales.
+
+## 1. Recuperación y límite de evidencia
+
+Se revisaron PR #254, el documento de continuidad, README y runtime de SP EXÁMENES. También se buscó el material original en los archivos accesibles de la conversación y en la biblioteca. No se recuperaron las capturas ni la transcripción literal de las 30 preguntas; solo están disponibles las letras y resúmenes históricos incluidos aquí.
+
+Esto no significa que las imágenes nunca se hayan compartido; significa que no están en las fuentes de continuidad accesibles en esta ejecución. No se reconstruyen enunciados ni opciones por inferencia.
+
+Un artículo puede respaldar una regla jurídica sin demostrar que una letra era la correcta para una pregunta cuyo enunciado no está disponible. Por eso se separan el cotejo normativo y la validación de la respuesta del examen.
+
+## 2. Hallazgos nuevos prioritarios
+
+### H1 — B1-P14: cita del artículo 71 incorrecta
+
+El art. 71 del Reglamento vigente regula la desagregación tecnológica en obras para licitaciones con presupuesto referencial igual o superior a USD 1.000.000. No regula la ejecución de garantías.
+
+Según el supuesto, las referencias pertinentes son:
+- LOSNCP art. 84: formas de garantías y ejecución de garantías bancarias o pólizas mediante requerimiento escrito de la entidad beneficiaria, sin trámite administrativo previo.
+- LOSNCP art. 88: principios para la ejecución de pólizas de seguros.
+- LOSNCP art. 109: efectos de la terminación unilateral y ejecución de garantías de fiel cumplimiento y, cuando corresponda, de buen uso del anticipo.
+- Reglamento art. 410: después de la terminación unilateral, si el contratista no paga la liquidación, la entidad requiere al garante la ejecución y el pago de los valores liquidados.
+
+**Corrección:** retirar el art. 71 de P14. No reemplazarlo por un solo artículo sin recuperar el enunciado; la norma depende de si se pregunta por la garantía, su ejecución inmediata, la terminación unilateral o el cobro posterior.
+
+### H2 — B1-P13: 15% no es un límite general
+
+LOSNCP art. 101:
+- Contratos complementarios, regla general: máximo 8% del valor del contrato principal.
+- Obras: agregado de contratos complementarios, órdenes de trabajo y diferencias en cantidades: máximo general 15%.
+- Consultoría: contratos complementarios hasta 15%.
+- Excepción: hasta 35% en los supuestos y con informe favorable de Contraloría previstos en el mismo artículo.
+
+**Corrección:** no responder «15%» sin identificar la figura y el objeto contractual. La respuesta histórica D sigue sin validarse.
+
+### H3 — B1-P04: artículo 354 pertinente, pero incompleto como fundamento
+
+El Reglamento art. 354 define la subcontratación y obliga a la entidad a verificar que no se incurra en prohibición de intermediación. La prohibición general está en la Disposición General Segunda de la LOSNCP: contratar por terceros, intermediarios, delegados o agentes de compra está prohibido, salvo excepciones expresas del Reglamento. La LOSNCP art. 38 numeral 6 contiene además una regla específica para contratación interadministrativa.
+
+**Corrección:** para la prohibición, citar primero la Disposición General Segunda; usar el art. 354 como regla de control de subcontratación. No presentarlo como definición completa de toda intermediación.
+
+### H4 — B1-P11: artículo 356 solo respalda una respuesta condicionada
+
+El Reglamento art. 356 regula prórrogas y suspensión temporal del plazo contractual. La entidad contratante puede declarar la suspensión como medida temporal y excepcional, mediante motivación. Por tanto, «Entidad contratante» puede ser correcto si el enunciado pregunta quién declara la suspensión; no valida cualquier pregunta sobre la entidad contratante.
+
+### H5 — Cotejos normativos confirmados, letras aún no verificadas
+
+- **B1-P02, Reglamento art. 60 — UAFE:** el certificado se exige en ejecución contractual cuando la actividad principal o secundaria del contratista está sujeta a reporte UAFE. La entidad verifica el RUC. El plazo ordinario es de 30 días desde la suscripción; si el plazo de ejecución es menor a 30 días, se entrega al día siguiente. El inciso final fue agregado por el art. 9 del Decreto Ejecutivo 461 y dispone la presentación incluso si el contratista cambia a una actividad no sujeta a reporte.
+- **B1-P06, Reglamento art. 410 — terminación unilateral:** la resolución debe establecer avance físico y liquidación financiera y contable. También regula el pago del contratista y el requerimiento al garante si no paga.
+- **B1-P07, Reglamento art. 409 — contratista incumplido:** la resolución de terminación unilateral debe declarar expresamente al contratista como incumplido. No confundir con adjudicatario fallido, como en el supuesto de no suscribir el contrato.
+- **B1-P09, Reglamento art. 332 — pasajes aéreos:** numeral 1 permite hasta el 100% de anticipo cuando se contrata directamente con la aerolínea. Numeral 4 permite acudir a agencias de viaje por razones técnicas y operativas, aplicando régimen común. No mezclar ambos mecanismos.
+- **B1-P12, LOSNCP art. 86 — garantía por anticipo:** para recibir un anticipo, el contratista debe rendir previamente garantías por igual valor del anticipo; se reducen conforme a amortización y Reglamento. Esto respalda la frase histórica solo si el ítem preguntaba por la garantía del anticipo.
+- **B1-P10, LOSNCP arts. 106.4, 108 y 109:** el incumplimiento puede sustentar terminación unilateral en el supuesto legal, pero no toda falta produce terminación automática; debe comprobarse causal y trámite, incluida la notificación previa.
+- **B1-P25, LOSNCP art. 95 y Reglamento art. 414:** la liquidación pone fin al negocio jurídico; el pago efectivo de los valores liquidados extingue absolutamente las obligaciones. La terminación por sí sola no las extingue.
+
+### H6 — B1-P15: cinco días tiene varios supuestos
+
+El Reglamento art. 415 fija un máximo de cinco días para remitir al SERCOP la información de registro, contado desde la notificación del acto que declara adjudicatario fallido o contratista incumplido. El art. 408 contempla cinco días para notificar determinados cambios en la estructura de propiedad del contratista. Sin el enunciado no se puede asignar uno de esos plazos a P15.
+
+### H7 — B1-P25: liquidación y pago efectivo no son sinónimos
+
+LOSNCP art. 95: la liquidación pone fin al negocio jurídico; el pago efectivo de los valores liquidados extingue absolutamente las obligaciones derivadas del contrato, sin perjuicio de responsabilidades posteriores. Reglamento art. 414: la terminación por sí sola no extingue todas las obligaciones y la liquidación pone fin al negocio jurídico.
+
+**Corrección:** si pregunta cuándo termina el negocio jurídico, responder liquidación; si pregunta por extinción absoluta de obligaciones, incluir pago efectivo. La corrección histórica B→A solo se respalda bajo la primera formulación.
+
+## 3. Matriz provisional de los 30 ítems
+
+| Ítem / pregunta recuperada | Respuesta entregada | Respuesta verificada con evidencia disponible | Fundamento y fuente oficial | Estado | Corrección preventiva |
+|---|---|---|---|---|---|
+| B1-P01 — agencias de viaje | A — Agencias de viaje | Condicional: agencia por razones técnicas y operativas; letra no confirmada | Reglamento art. 332.4 | COTEJO PARCIAL | No es vía automática; comprobar el supuesto y régimen común |
+| B1-P02 — certificado UAFE | B — Certificado UAFE | Regla condicional confirmada; letra no confirmada | Reglamento art. 60; Decreto 461 art. 9 | COTEJO PARCIAL | Verificar actividad sujeta a reporte, RUC y plazo; no aplica a todo contratista |
+| B1-P03 — Ministerio de Economía y Finanzas | D — Ministerio de Economía y Finanzas | No determinable | Enunciado y norma no recuperados | NO VERIFICABLE | No validar por el nombre de una institución |
+| B1-P04 — intermediación de proveedores | A — Intermediación de proveedores | Prohibición general identificada; letra depende de enunciado y excepción | LOSNCP Disposición General Segunda y art. 38.6; Reglamento art. 354 | COTEJO PARCIAL | Citar Disposición General Segunda para la prohibición; art. 354 para subcontratación |
+| B1-P05 — ejecución de obras | C — Ejecución de obras | No determinable | Enunciado y opciones no recuperados | NO VERIFICABLE | No inferir la regla desde el resumen |
+| B1-P06 — avance físico y liquidación financiera/contable | A — Avance físico y liquidación financiera/contable | La descripción coincide con art. 410; letra no confirmada | Reglamento art. 410 | COTEJO PARCIAL | Si pregunta por resolución de terminación unilateral, incluir ambos elementos y el plazo de pago |
+| B1-P07 — contratista incumplido | B inicialmente; luego D — Contratista incumplido | D es compatible con terminación unilateral; no con falta de suscripción | Reglamento arts. 409 y 415; LOSNCP art. 106 | CORRECCIÓN HISTÓRICA SUSTENTADA; ÍTEM PENDIENTE | Distinguir contratista incumplido de adjudicatario fallido; conservar cambio B→D |
+| B1-P08 — tres meses | A — 3 meses | No determinable | Enunciado, supuesto y artículo no recuperados | NO VERIFICABLE | Identificar hecho inicial y unidad de cómputo antes de validar |
+| B1-P09 — anticipo del 100% | C — 100% del anticipo | Condicional: hasta 100% solo en contratación directa con aerolínea | Reglamento art. 332.1 y numeral 4 | COTEJO PARCIAL | No extender el numeral 1 a agencias de viaje |
+| B1-P10 — incumplimiento de obligaciones contractuales | A — Incumplimiento de obligaciones contractuales | Puede ser causal en el supuesto legal; no toda falta termina automáticamente el contrato | LOSNCP arts. 106.4, 108 y 109 | COTEJO PARCIAL | Comprobar causal, notificación y oportunidad de remediar |
+| B1-P11 — entidad contratante | A — Entidad contratante | Condicional: respalda quién declara suspensión temporal del plazo | Reglamento art. 356 | COTEJO PARCIAL | Vincular la respuesta al verbo y supuesto exactos |
+| B1-P12 — garantías por valor otorgado | D — Garantías por valor otorgado | Condicional: garantía por anticipo igual al valor del anticipo | LOSNCP art. 86; Reglamento arts. 346 y 352 | COTEJO PARCIAL | Distinguir garantía de anticipo, fiel cumplimiento y técnica |
+| B1-P13 — porcentaje del contrato principal | D — 15% | No general: 8% complementarios; 15% en supuestos específicos de obras o consultoría; excepción hasta 35% | LOSNCP art. 101 | AMBIGUA / NO VALIDADA | Identificar objeto y suma antes de escoger 8%, 15% o 35% |
+| B1-P14 — ejecución de garantías | C — Ejecución de garantías; se citó art. 71 | La cita art. 71 es incorrecta; opción correcta no determinable sin supuesto | LOSNCP arts. 84, 88 y 109; Reglamento art. 410 | CITA HISTÓRICA INCORRECTA / PENDIENTE | Retirar art. 71; seleccionar norma según ejecución inmediata, póliza o terminación |
+| B1-P15 — cinco días | D — 5 días | No determinable; hay varios plazos de cinco días | Reglamento arts. 408 y 415 | AMBIGUA | Identificar quién actúa, qué hace y desde qué hecho se cuenta |
+| B1-P16 — solo se recuperó la letra | D | No determinable | Sin enunciado, opciones ni fuente | NO VERIFICABLE | No inferir texto desde la letra |
+| B1-P17 — solo se recuperó la letra | B | No determinable | Sin enunciado, opciones ni fuente | NO VERIFICABLE | No inferir texto desde la letra |
+| B1-P18 — solo se recuperó la letra | B | No determinable | Sin enunciado, opciones ni fuente | NO VERIFICABLE | La explicación posterior no sustituye la captura literal |
+| B1-P19 — solo se recuperó la letra | C | No determinable | Sin enunciado, opciones ni fuente | NO VERIFICABLE | No inferir texto desde la letra |
+| B1-P20 — solo se recuperó la letra | B | No determinable | Sin enunciado, opciones ni fuente | NO VERIFICABLE | No inferir texto desde la letra |
+| B1-P21 — solo se recuperó la letra | D | No determinable | Sin enunciado, opciones ni fuente | NO VERIFICABLE | No inferir texto desde la letra |
+| B1-P22 — solo se recuperó la letra | C | No determinable | Sin enunciado, opciones ni fuente | NO VERIFICABLE | La explicación posterior no sustituye cotejo literal |
+| B1-P23 — solo se recuperó la letra | D | No determinable | Sin enunciado, opciones ni fuente | NO VERIFICABLE | No inferir texto desde la letra |
+| B1-P24 — solo se recuperó la letra | A | No determinable | Sin enunciado, opciones ni fuente | NO VERIFICABLE | No inferir texto desde la letra |
+| B1-P25 — liquidación/extinción | B inicialmente; luego A | A compatible si pregunta cuándo termina el negocio jurídico; pago efectivo extingue absolutamente obligaciones | LOSNCP art. 95; Reglamento art. 414 | CORRECCIÓN HISTÓRICA CON SOPORTE; PENDIENTE | Separar liquidación de pago efectivo |
+| B2-P01 — segundo bloque, tema no recuperado | A; marcada históricamente como probablemente errónea | No determinable; no se confirma ni reemplaza por conjetura | Enunciado y opciones no recuperados | REVISIÓN PRIORITARIA / NO VERIFICABLE | Conservar A solo como dato histórico; resolver desde captura original |
+| B2-P02 — segundo bloque | No recuperada | No determinable | Sin respuesta, enunciado ni opciones | NO VERIFICABLE | No inventar respuesta |
+| B2-P03 — segundo bloque | No recuperada | No determinable | Sin respuesta, enunciado ni opciones | NO VERIFICABLE | No inventar respuesta |
+| B2-P04 — segundo bloque | No recuperada | No determinable | Sin respuesta, enunciado ni opciones | NO VERIFICABLE | No inventar respuesta |
+| B2-P05 — segundo bloque | No recuperada | No determinable | Sin respuesta, enunciado ni opciones | NO VERIFICABLE | No inventar respuesta |
+
+**Resultado:** 30 ítems registrados; 0 plenamente verificados a nivel de pregunta y opción; 1 cita histórica expresamente incorrecta (B1-P14, art. 71); los demás siguen pendientes por falta de texto/opciones o por depender del supuesto exacto.
+
+## 4. Artículos del historial contrastados, pero no asignables a un ítem
+
+| Artículo | Materia vigente | Control preventivo |
+|---|---|---|
+| Reglamento 328 | Garantías en contratos de seguros; excluye los arts. 84–87 LOSNCP para esa especialidad | No usarlo como regla general de garantías |
+| Reglamento 375 | Multas durante ejecución contractual | No confundir multa con terminación unilateral |
+| Reglamento 382 | Reajuste en ejecución de obras | No usarlo para porcentajes de contratos complementarios |
+| Reglamento 408 | Causales adicionales de terminación unilateral; incluye aviso en cinco días sobre cambios de propiedad | No confundir con resolución de terminación del art. 409 |
+| Reglamento 432 | Supervisión de oficio del SERCOP en fase precontractual | No presentarlo como regla general de administración contractual |
+| Reglamento 436 | Suspensión del procedimiento precontractual por vinculación o colusión | No extenderlo a cualquier incumplimiento contractual |
+
+## 5. Fuentes primarias oficiales consultadas
+
+1. LOSNCP, PDF alojado por SERCOP; encabezado indica última reforma 07-oct-2025:  
+https://portal.compraspublicas.gob.ec/sercop/wp-content/uploads/2025/12/LOSNCP.pdf
+2. Reglamento General de la LOSNCP, PDF consolidado alojado por SERCOP; encabezado indica última reforma 30-jul-2026:  
+https://portal.compraspublicas.gob.ec/sercop/wp-content/uploads/2026/08/REGLAMENTO-DE-LA-LEY-ORGANICA-SISTEMA-NACIONAL-CONTRATACION-PUBLICA.pdf
+3. Decreto Ejecutivo 461, publicado en Registro Oficial Suplemento 337 de 30-jul-2026:  
+https://portal.compraspublicas.gob.ec/sercop/normativa/n_r_decretos/https-portal-compraspublicas-gob-ec-sercop-wp-content-uploads-2026-07-decreto-ejecutivo-no-461-20260629212208-pdf
+
+Para cada procedimiento concreto debe verificarse la fecha de inicio, el régimen transitorio y las disposiciones aplicables. No basta aplicar automáticamente el texto consolidado más reciente.
+
+## 6. Auditoría del protocolo de una captura
+
+### Estado encontrado en main
+
+- La interfaz deshabilita el botón mientras una consulta está en curso; evita dos envíos simultáneos por doble clic.
+- El Worker exige fundamento oficial, permite NO CONCLUYENTE y prohíbe inventar artículos.
+- El prompt actual no establece expresamente que una captura deba producir una sola respuesta final ni que no se presenten varias letras.
+- No diferencia claramente una pregunta con varios incisos de varias preguntas independientes en una misma imagen.
+- La interfaz mostraba páginas oficiales, pero no desplegaba por separado los PDF adjuntados al modelo ni los PDF que no se pudieron recuperar.
+- Las preguntas y fotografías no se guardan en un historial persistente. La trazabilidad visible se limita a respuesta y fuentes/fechas; no se debe prometer un expediente permanente de cada captura.
+
+### Protocolo para el piloto
+
+1. **Una solicitud = un ítem lógico = una respuesta.** La imagen y el texto son la misma pregunta. Un caso práctico con varios datos sigue siendo un ítem si tiene una sola consigna principal.
+2. Si la imagen contiene dos o más preguntas independientes, no resolverlas en lote; pedir una captura por pregunta.
+3. Si pregunta y opciones se leen, responder directamente sin pedir que se reenvíe la captura ni repetir datos visibles.
+4. Si no se leen, pedir solo el recorte o texto específico que falta.
+5. Para opción múltiple, primera línea: **Respuesta: [LETRA] — [texto de la opción]**. Solo una letra. Para caso abierto: **Respuesta directa: [conclusión breve]**. Si falta evidencia: **NO CONCLUYENTE — [motivo concreto]**. Nunca presentar respuestas alternativas como respuesta final.
+6. Después de la primera línea, incluir fundamento, norma, artículo/numeral, versión o reforma, URL y fecha/hora de consulta.
+7. Señalar documentos no recuperados. No citar como leído un PDF que no fue adjuntado al modelo.
+8. Si se corrige una respuesta anterior, conservar la respuesta previa y explicar qué evidencia motivó el cambio. No sustituir silenciosamente B por D o B por A.
+9. Si la fuente es parcial, la confianza no puede ser alta. Si no hay evidencia específica, usar NO CONCLUYENTE.
+10. Mantener la regla de integridad académica: práctica y estudio; no seleccionar respuestas durante una evaluación oficial activa.
+
+### Cambios propuestos en esta rama
+
+- Añadir instrucciones explícitas de una pregunta y una respuesta por captura al prompt del Worker.
+- Exigir una sola letra y texto de opción en la primera línea, o NO CONCLUYENTE cuando la evidencia no alcanza.
+- Mostrar páginas oficiales, PDF efectivamente recuperados y PDF no consultados.
+- Documentar que no existe almacenamiento persistente de imágenes ni respuestas.
+
+**Limitación:** las instrucciones del prompt reducen el riesgo, pero no validan el formato de manera determinista. Solo se podrá declarar probado después de ejecutar capturas reales y comprobar que no haya varias letras, fuentes no leídas o respuestas contradictorias.
+
+## 7. Pruebas de aceptación antes de la prueba final
+
+1. Captura legible de opción múltiple: una letra, texto de opción y fundamento.
+2. Captura de caso práctico: una conclusión directa, sin alternativas.
+3. Imagen con dos preguntas independientes: no resolver en lote; pedir que se separen.
+4. Captura borrosa: pedir solo el fragmento ilegible.
+5. Norma no recuperada: NO CONCLUYENTE y confianza baja.
+6. Respuesta basada en PDF: el usuario puede abrir el PDF en fuentes consultadas.
+7. PDF no recuperado: aparece como no consultado y no se presenta como leído.
+8. Corrección de respuesta: conservar respuesta anterior y explicar el cambio.
+
+## 8. Decisión y siguiente acción
+
+**RESULTADO:** se corrigió el mapa de artículos para UAFE, pasajes aéreos, intermediación, terminación unilateral, garantías y liquidación. Se detectó una cita errónea clara en B1-P14 y se precisó la ambigüedad del 15% en B1-P13.  
+**EVIDENCIA:** PDFs oficiales de LOSNCP y Reglamento General alojados por SERCOP, con fechas de reforma visibles.  
+**DECISIÓN:** ninguna de las 30 preguntas se marca como plenamente verificada mientras falten los enunciados y opciones originales.  
+**APRENDIZAJE:** el artículo correcto no valida por sí solo una letra; el supuesto literal, las opciones y la fecha normativa son indispensables.  
+**ADAPTACIÓN:** una captura debe generar una sola respuesta directa, con fuentes visibles y declaración de documentos no recuperados.  
+**SIGUIENTE ACCIÓN:** ejecutar CI de esta rama y probar las ocho condiciones de aceptación. Para cerrar la auditoría jurídica se necesita recuperar el material original que no aparece en las fuentes de continuidad accesibles.
