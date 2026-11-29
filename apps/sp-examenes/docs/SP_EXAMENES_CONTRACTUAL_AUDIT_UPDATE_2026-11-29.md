@@ -176,4 +176,6 @@ Para cada procedimiento concreto debe verificarse la fecha de inicio, el régime
 **DECISIÓN:** ninguna de las 30 preguntas se marca como plenamente verificada mientras falten los enunciados y opciones originales.  
 **APRENDIZAJE:** el artículo correcto no valida por sí solo una letra; el supuesto literal, las opciones y la fecha normativa son indispensables.  
 **ADAPTACIÓN:** una captura debe generar una sola respuesta directa, con fuentes visibles y declaración de documentos no recuperados.  
-**SIGUIENTE ACCIÓN:** ejecutar CI de esta rama y probar las ocho condiciones de aceptación. Para cerrar la auditoría jurídica se necesita recuperar el material original que no aparece en las fuentes de continuidad accesibles.
+**CI:** AUREA P0 #1129 SUCCESS (Typecheck y Tests); SP Examenes Pilot Check #98 SUCCESS (bundle Worker dry-run sin despliegue); Conchita Typecheck Diagnostic #533 SUCCESS.
+
+**SIGUIENTE ACCIÓN:** ejecutar las ocho condiciones de aceptación con capturas reales y cerrar la auditoría jurídica cuando se recupere el material original que no aparece en las fuentes de continuidad accesibles.
