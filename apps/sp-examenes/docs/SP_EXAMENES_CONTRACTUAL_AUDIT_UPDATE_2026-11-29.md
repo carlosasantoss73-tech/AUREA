@@ -54,7 +54,6 @@ El Reglamento art. 356 regula prórrogas y suspensión temporal del plazo contra
 - **B1-P09, Reglamento art. 332 — pasajes aéreos:** numeral 1 permite hasta el 100% de anticipo cuando se contrata directamente con la aerolínea. Numeral 4 permite acudir a agencias de viaje por razones técnicas y operativas, aplicando régimen común. No mezclar ambos mecanismos.
 - **B1-P12, LOSNCP art. 86 — garantía por anticipo:** para recibir un anticipo, el contratista debe rendir previamente garantías por igual valor del anticipo; se reducen conforme a amortización y Reglamento. Esto respalda la frase histórica solo si el ítem preguntaba por la garantía del anticipo.
 - **B1-P10, LOSNCP arts. 106.4, 108 y 109:** el incumplimiento puede sustentar terminación unilateral en el supuesto legal, pero no toda falta produce terminación automática; debe comprobarse causal y trámite, incluida la notificación previa.
-- **B1-P25, LOSNCP art. 95 y Reglamento art. 414:** la liquidación pone fin al negocio jurídico; el pago efectivo de los valores liquidados extingue absolutamente las obligaciones. La terminación por sí sola no las extingue.
 
 ### H6 — B1-P15: cinco días tiene varios supuestos
 
@@ -149,7 +148,7 @@ Para cada procedimiento concreto debe verificarse la fecha de inicio, el régime
 9. Si la fuente es parcial, la confianza no puede ser alta. Si no hay evidencia específica, usar NO CONCLUYENTE.
 10. Mantener la regla de integridad académica: práctica y estudio; no seleccionar respuestas durante una evaluación oficial activa.
 
-### Cambios propuestos en esta rama
+### Cambios incluidos en esta rama
 
 - Añadir instrucciones explícitas de una pregunta y una respuesta por captura al prompt del Worker.
 - Exigir una sola letra y texto de opción en la primera línea, o NO CONCLUYENTE cuando la evidencia no alcanza.
