@@ -11,7 +11,7 @@ describe("enforceEvidenceGate", () => {
       "Confianza: media"
     ].join("\n\n");
     const result = enforceEvidenceGate(answer);
-    expect(result).toContain("Respuesta propuesta:\nNO CONCLUYENTE");
+    expect(result).toMatch(/^NO CONCLUYENTE/);
     expect(result).toContain("Confianza: baja");
     expect(result).not.toContain("La omisión se clasifica como subsanable.");
     expect(result).toContain("SERCOP — https://example.test");
@@ -26,7 +26,7 @@ describe("enforceEvidenceGate", () => {
       "Confianza: media"
     ].join("\n\n");
     const result = enforceEvidenceGate(answer);
-    expect(result).toContain("Respuesta propuesta:\nNO CONCLUYENTE");
+    expect(result).toMatch(/^NO CONCLUYENTE/);
     expect(result).toContain("Confianza: baja");
     expect(result).not.toContain("se clasifica generalmente como una falta insubsanable");
   });
@@ -40,7 +40,7 @@ describe("enforceEvidenceGate", () => {
       "Confianza: media"
     ].join("\n\n");
     const result = enforceEvidenceGate(answer);
-    expect(result).toContain("Respuesta propuesta:\nNO CONCLUYENTE");
+    expect(result).toMatch(/^NO CONCLUYENTE/);
     expect(result).toContain("Confianza: baja");
     expect(result).not.toContain("podría ser insubsanable");
   });
@@ -54,17 +54,17 @@ describe("enforceEvidenceGate", () => {
       "Confianza: baja"
     ].join("\n\n");
     const result = enforceEvidenceGate(answer);
-    expect(result).toContain("Respuesta propuesta:\nNO CONCLUYENTE");
+    expect(result).toMatch(/^NO CONCLUYENTE/);
     expect(result).not.toContain("Se infiere la subsanabilidad por analogía");
   });
 
   it("preserves a supported answer when no missing-rule warning exists", () => {
     const answer = "Respuesta propuesta: Subsanable.\n\nFuentes oficiales: norma aplicable.";
-    expect(enforceEvidenceGate(answer)).toBe(answer);
+    expect(enforceEvidenceGate(answer)).toBe("Subsanable.\n\nFuentes oficiales: norma aplicable.");
   });
 
   it("preserves a non-conclusive answer without a classification assertion", () => {
     const answer = "Respuesta propuesta: NO CONCLUYENTE.\n\nQué no se pudo verificar: falta el artículo específico.";
-    expect(enforceEvidenceGate(answer)).toBe(answer);
+    expect(enforceEvidenceGate(answer)).toBe("NO CONCLUYENTE.\n\nQué no se pudo verificar: falta el artículo específico.");
   });
 });
