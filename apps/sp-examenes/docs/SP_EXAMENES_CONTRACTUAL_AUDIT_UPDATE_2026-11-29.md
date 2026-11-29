@@ -80,7 +80,7 @@ LOSNCP art. 95: la liquidación pone fin al negocio jurídico; el pago efectivo 
 | B1-P09 — anticipo del 100% | C — 100% del anticipo | Condicional: hasta 100% solo en contratación directa con aerolínea | Reglamento art. 332.1 y numeral 4 | COTEJO PARCIAL | No extender el numeral 1 a agencias de viaje |
 | B1-P10 — incumplimiento de obligaciones contractuales | A — Incumplimiento de obligaciones contractuales | Puede ser causal en el supuesto legal; no toda falta termina automáticamente el contrato | LOSNCP arts. 106.4, 108 y 109 | COTEJO PARCIAL | Comprobar causal, notificación y oportunidad de remediar |
 | B1-P11 — entidad contratante | A — Entidad contratante | Condicional: respalda quién declara suspensión temporal del plazo | Reglamento art. 356 | COTEJO PARCIAL | Vincular la respuesta al verbo y supuesto exactos |
-| B1-P12 — garantías por valor otorgado | D — Garantías por valor otorgado | Condicional: garantía por anticipo igual al valor del anticipo | LOSNCP art. 86; Reglamento arts. 346 y 352 | COTEJO PARCIAL | Distinguir garantía de anticipo, fiel cumplimiento y técnica |
+| B1-P12 — garantías por valor otorgado | D — Garantías por valor otorgado | Condicional: garantía por anticipo igual al valor del anticipo | LOSNCP art. 86; Reglamento art. 346 (vigencia/reducción); art. 352 regula el anticipo, no la garantía | COTEJO PARCIAL | Distinguir garantía de anticipo, fiel cumplimiento y técnica |
 | B1-P13 — porcentaje del contrato principal | D — 15% | No general: 8% complementarios; 15% en supuestos específicos de obras o consultoría; excepción hasta 35% | LOSNCP art. 101 | AMBIGUA / NO VALIDADA | Identificar objeto y suma antes de escoger 8%, 15% o 35% |
 | B1-P14 — ejecución de garantías | C — Ejecución de garantías; se citó art. 71 | La cita art. 71 es incorrecta; opción correcta no determinable sin supuesto | LOSNCP arts. 84, 88 y 109; Reglamento art. 410 | CITA HISTÓRICA INCORRECTA / PENDIENTE | Retirar art. 71; seleccionar norma según ejecución inmediata, póliza o terminación |
 | B1-P15 — cinco días | D — 5 días | No determinable; hay varios plazos de cinco días | Reglamento arts. 408 y 415 | AMBIGUA | Identificar quién actúa, qué hace y desde qué hecho se cuenta |
@@ -152,6 +152,7 @@ Para cada procedimiento concreto debe verificarse la fecha de inicio, el régime
 
 - Añadir instrucciones explícitas de una pregunta y una respuesta por captura al prompt del Worker.
 - Exigir una sola letra y texto de opción en la primera línea, o NO CONCLUYENTE cuando la evidencia no alcanza.
+- Normalizar la salida de la guardia de evidencia para que NO CONCLUYENTE sea realmente la primera línea; actualizar sus pruebas unitarias.
 - Mostrar páginas oficiales, PDF efectivamente recuperados y PDF no consultados.
 - Documentar que no existe almacenamiento persistente de imágenes ni respuestas.
 
