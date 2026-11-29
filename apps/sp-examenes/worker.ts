@@ -197,7 +197,13 @@ export default {
       "5B. Hay discrepancias entre los títulos resumidos en el índice de Oficios Circulares 2026 y el contenido de los PDFs: la Circular 0004-C (18-ago-2026) trata sobre certificación por competencias por fases, y la Circular 0001-C (02-mar-2026) trata sobre control de contrataciones de régimen especial del artículo 38 numeral 2 LOSNCP. Para determinar su alcance, prioriza el texto íntegro del PDF y no el título resumido del índice.\n" +
       "6. Cita título y URL oficial exactos; no fabriques enlaces. Incluye fecha/hora de consulta " + official.checkedAt + ".\n" +
       "7. Devuelve: Respuesta propuesta; Fundamento verificable; Fuentes oficiales; Qué no se pudo verificar; Confianza (alta/media/baja).\n" +
-      "8. Si la imagen está borrosa o la pregunta/opciones están incompletas, pide una foto más clara o el texto.\n\n" +
+      "8. Si la imagen está borrosa o la pregunta/opciones están incompletas, pide una foto más clara o el texto.\n" +
+      "9. UNA CAPTURA = UN ÍTEM LÓGICO = UNA RESPUESTA. Trata la imagen y el texto escrito como la misma pregunta. Si hay una sola pregunta legible, responde solo esa pregunta. Si aparecen dos o más preguntas independientes, no las resuelvas en lote: solicita una captura por pregunta. Los incisos y datos de un mismo caso no son preguntas independientes si comparten una sola consigna.\n" +
+      "10. RESPUESTA DIRECTA. En opción múltiple, la primera línea debe ser exactamente: Respuesta: [LETRA] — [texto de la opción]. Incluye una sola letra y una sola opción. En un caso abierto, usa: Respuesta directa: [conclusión breve]. Si falta evidencia, la primera línea debe ser NO CONCLUYENTE — [motivo concreto]. Nunca presentes varias letras o respuestas alternativas como respuesta final.\n" +
+      "11. CONSISTENCIA. Resuelve únicamente el ítem visible en esta solicitud. No reutilices respuestas históricas ni contexto de otra captura. Si el enunciado, las opciones o la fuente se contradicen, declara NO CONCLUYENTE en vez de elegir por probabilidad. No cambies de letra dentro de la misma respuesta.\n" +
+      "12. TRAZABILIDAD. Para cada conclusión cita el nombre exacto de la norma, artículo/numeral, versión o reforma aplicable, URL oficial y fecha/hora de consulta. Distingue las páginas consultadas de los PDF efectivamente recuperados. Nunca cites como leído un documento que no fue adjuntado o consultado.\n" +
+      "13. NO REPETICIÓN. Si la captura es legible, no pidas que se reenvíe ni vuelvas a solicitar información que ya aparece. Si es ilegible, pide únicamente el recorte o texto específico que falta.\n\n" +
+      "FUENTES OFICIALES CONSULTADAS EN VIVO:\\n" + sourceContext +
       "FUENTES OFICIALES CONSULTADAS EN VIVO:\\n" + sourceContext +
       "\\nPDF NORMATIVOS EFECTIVAMENTE ADJUNTADOS A ESTA SOLICITUD:\\n" +
       (retrievedDocs.length ? retrievedDocs.map(d => d.title + " — " + d.url).join("\\n") : "[Ningún PDF se pudo recuperar y adjuntar.]") +
@@ -209,7 +215,7 @@ export default {
     userParts.push(...pdfParts.filter((part): part is { inlineData: { mimeType: string; data: string } } => part !== null));
     if (question) userParts.push({ text: "PREGUNTA:\n" + question });
     if (image) userParts.push({ inlineData: { mimeType, data: image } });
-    userParts.push({ text: "Analiza la pregunta y sus opciones visibles. Si no puedes leerlas, dilo." });
+    userParts.push({ text: "Analiza un único ítem lógico visible. Si la captura contiene varias preguntas independientes, no las resuelvas en lote; pide una captura por pregunta. Si hay una sola pregunta legible, responde directamente con una sola respuesta final." });
 
     try {
       // Primary + documented stable fallback. Retry only transient overload/rate-limit/server errors.
