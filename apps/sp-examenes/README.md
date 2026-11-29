@@ -68,3 +68,13 @@ Estas páginas son un punto de entrada, no sustituyen revisar el texto de la nor
 - `sourceStatus` solo devuelve `complete` si todas las páginas oficiales seleccionadas y todos los PDF seleccionados se recuperaron correctamente; de lo contrario devuelve `partial`.
 - Esta actualización no constituye una base legal exhaustiva ni una certificación jurídica. El índice oficial es una guía de estado; para cada pregunta se debe leer la norma primaria y verificar reformas, transitorias, ámbito temporal y publicación en Registro Oficial.
 - Pendiente: CI en PR, prueba real POST contra el Worker desplegado, comparación de una pregunta con su norma exacta, prueba de fallo seguro y medición de latencia. No desplegar ni declarar el runtime actualizado antes de esas verificaciones.
+
+
+## Protocolo por captura y trazabilidad — 2026-11-29
+
+- Una solicitud representa un solo ítem lógico y debe producir una sola respuesta final. Si una imagen contiene varias preguntas independientes, el sistema debe pedir que se separen; no resolverlas en lote.
+- En opción múltiple, la primera línea debe identificar una sola letra y el texto de esa opción. Si no existe evidencia suficiente, debe responder NO CONCLUYENTE; no ofrecer letras alternativas.
+- La explicación debe identificar norma, artículo/numeral, versión o reforma, URL oficial y fecha/hora de consulta.
+- La interfaz debe mostrar páginas oficiales y PDF realmente recuperados, y marcar los PDF no consultados. No debe afirmar que se leyó un documento que no se recuperó.
+- Por privacidad, las preguntas y fotografías no se guardan en un historial persistente por defecto. La trazabilidad disponible es la respuesta y su evidencia visible, no un expediente histórico de la captura.
+- La matriz y auditoría provisional del examen contractual del 29-nov-2026 se documentan en docs/SP_EXAMENES_CONTRACTUAL_AUDIT_UPDATE_2026-11-29.md. Ningún ítem se considera plenamente verificado sin enunciado y opciones originales.
