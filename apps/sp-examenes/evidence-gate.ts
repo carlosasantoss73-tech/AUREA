@@ -4,16 +4,16 @@ const CLASSIFICATION_ASSERTION = /\b(?:se clasifica|clasifica|es|resulta|ser[ií
 
 export function enforceEvidenceGate(answer: string): string {
   // Normalize the legacy heading so every response starts with its direct answer.
-  const normalizedAnswer = answer.replace(/^Respuesta propuesta:\\s*/i, "");
+  const normalizedAnswer = answer.replace(/^Respuesta propuesta:\s*/i, "");
   // Inspect the complete answer: speculative classifications can appear after a cautious opening line.
   const proposed = normalizedAnswer;
-  const unverifiedIndex = normalizedAnswer.search(/Qu[eé] no se pudo verificar\\s*:/i);
+  const unverifiedIndex = normalizedAnswer.search(/Qu[eé] no se pudo verificar\s*:/i);
   const unverified = unverifiedIndex >= 0 ? normalizedAnswer.slice(unverifiedIndex) : "";
   if (!SPECIFIC_RULE_MISSING.test(unverified) || !CLASSIFICATION_ASSERTION.test(proposed)) {
     return normalizedAnswer;
   }
 
-  const sourcesMatch = normalizedAnswer.match(/Fuentes oficiales\\s*:[\\s\\S]*?(?=Qu[eé] no se pudo verificar\\s*:|Confianza\\s*:|$)/i);
+  const sourcesMatch = normalizedAnswer.match(/Fuentes oficiales\s*:[\s\S]*?(?=Qu[eé] no se pudo verificar\s*:|Confianza\s*:|$)/i);
   const sources = sourcesMatch?.[0]?.trim() || "Fuentes oficiales:\nSe consultaron fuentes oficiales, pero no se verificó una disposición específica aplicable al supuesto.";
   const missing = unverified.match(/Qu[eé] no se pudo verificar\s*:[\s\S]*?(?=Confianza\s*:|$)/i)?.[0]?.replace(/^Qu[eé] no se pudo verificar\s*:/i, "").trim()
     || "No se encontró una disposición oficial específica que resuelva el supuesto.";
