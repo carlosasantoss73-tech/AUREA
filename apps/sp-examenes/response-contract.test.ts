@@ -12,7 +12,7 @@ function answer(firstLine: string, sourceUrl = URL): string {
     "SERCOP — LOSNCP — " + sourceUrl,
     "Qué no se pudo verificar: no hay datos adicionales pendientes.",
     "Confianza: media"
-  ].join("\\n");
+  ].join("\n");
 }
 
 describe("enforceSingleAnswerContract", () => {
@@ -30,7 +30,7 @@ describe("enforceSingleAnswerContract", () => {
 
   it("fails closed when the model emits two answer headers", () => {
     const result = enforceSingleAnswerContract(
-      answer("Respuesta: A — Opción A") + "\\nRespuesta: B — Opción B",
+      answer("Respuesta: A — Opción A") + "\nRespuesta: B — Opción B",
       [URL],
       VERIFIED
     );
@@ -42,7 +42,7 @@ describe("enforceSingleAnswerContract", () => {
     const result = enforceSingleAnswerContract(
       answer("Respuesta: A — Opción A").replace(
         "Qué no se pudo verificar:",
-        "La respuesta correcta es B.\\nQué no se pudo verificar:"
+        "La respuesta correcta es B.\nQué no se pudo verificar:"
       ),
       [URL],
       VERIFIED
@@ -79,7 +79,7 @@ describe("enforceSingleAnswerContract", () => {
 
   it("rejects a response missing required traceability sections", () => {
     const result = enforceSingleAnswerContract(
-      "Respuesta: D — Opción D\\nFundamento verificable: coincide.",
+      "Respuesta: D — Opción D\nFundamento verificable: coincide.",
       [URL],
       VERIFIED
     );
