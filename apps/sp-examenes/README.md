@@ -78,3 +78,12 @@ Estas páginas son un punto de entrada, no sustituyen revisar el texto de la nor
 - La interfaz debe mostrar páginas oficiales y PDF realmente recuperados, y marcar los PDF no consultados. No debe afirmar que se leyó un documento que no se recuperó.
 - Por privacidad, las preguntas y fotografías no se guardan en un historial persistente por defecto. La trazabilidad disponible es la respuesta y su evidencia visible, no un expediente histórico de la captura.
 - La matriz y auditoría provisional del examen contractual del 29-nov-2026 se documentan en docs/SP_EXAMENES_CONTRACTUAL_AUDIT_UPDATE_2026-11-29.md. Ningún ítem se considera plenamente verificado sin enunciado y opciones originales.
+
+
+## Control de respuesta única y trazabilidad — 2026-11-30
+
+- El Worker aplica un control determinista después del modelo: una sola cabecera de respuesta, sin una segunda cabecera ni contradicción explícita de letra.
+- Para aceptar una respuesta afirmativa exige las secciones de fundamento, fuentes, límites de verificación y confianza, además de una URL que coincida con una fuente efectivamente recuperada en esa solicitud.
+- Si falla el formato o la correspondencia de la fuente, responde NO CONCLUYENTE y solo muestra las fuentes realmente recuperadas.
+- Este control valida el formato y la trazabilidad de URL; no certifica la corrección jurídica ni la interpretación visual de la pregunta.
+- La regla de separar imágenes con varias preguntas independientes continúa requiriendo prueba con capturas reales. No se declara validada por prompt ni por tests unitarios.
