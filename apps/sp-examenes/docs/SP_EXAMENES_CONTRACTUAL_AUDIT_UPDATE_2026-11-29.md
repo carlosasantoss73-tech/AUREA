@@ -8,6 +8,8 @@
 
 Se revisaron PR #254, el documento de continuidad, README y runtime de SP EXÁMENES. También se buscó el material original en los archivos accesibles de la conversación y en la biblioteca. No se recuperaron las capturas ni la transcripción literal de las 30 preguntas; solo están disponibles las letras y resúmenes históricos incluidos aquí.
 
+El contexto histórico confirma la estructura del examen: 25 preguntas de opción múltiple A/B/C/D (B1-P01 a B1-P25) y cinco casos prácticos (B2-P01 a B2-P05). No se recuperaron los enunciados ni las opciones literales de ninguno de esos 30 ítems.
+
 Esto no significa que las imágenes nunca se hayan compartido; significa que no están en las fuentes de continuidad accesibles en esta ejecución. No se reconstruyen enunciados ni opciones por inferencia.
 
 Un artículo puede respaldar una regla jurídica sin demostrar que una letra era la correcta para una pregunta cuyo enunciado no está disponible. Por eso se separan el cotejo normativo y la validación de la respuesta del examen.
@@ -94,11 +96,11 @@ LOSNCP art. 95: la liquidación pone fin al negocio jurídico; el pago efectivo 
 | B1-P23 — solo se recuperó la letra | D | No determinable | Sin enunciado, opciones ni fuente | NO VERIFICABLE | No inferir texto desde la letra |
 | B1-P24 — solo se recuperó la letra | A | No determinable | Sin enunciado, opciones ni fuente | NO VERIFICABLE | No inferir texto desde la letra |
 | B1-P25 — liquidación/extinción | B inicialmente; luego A | No se valida A: existe tensión entre LOSNCP art. 95 (liquidación pone fin al negocio; pago efectivo extingue absolutamente obligaciones y finaliza el negocio) y el art. 414 del Reglamento (atribuye a la liquidación el agotamiento de responsabilidades y obligaciones) | LOSNCP art. 95; Reglamento art. 414; prevalencia de la Ley | AMBIGUA / PENDIENTE DE ENUNCIADO Y OPCIONES | Distinguir cierre/liquidación de extinción absoluta por pago; no presentar la letra A como verificada |
-| B2-P01 — segundo bloque, tema no recuperado | A; marcada históricamente como probablemente errónea | No determinable; no se confirma ni reemplaza por conjetura | Enunciado y opciones no recuperados | REVISIÓN PRIORITARIA / NO VERIFICABLE | Conservar A solo como dato histórico; resolver desde captura original |
-| B2-P02 — segundo bloque | No recuperada | No determinable | Sin respuesta, enunciado ni opciones | NO VERIFICABLE | No inventar respuesta |
-| B2-P03 — segundo bloque | No recuperada | No determinable | Sin respuesta, enunciado ni opciones | NO VERIFICABLE | No inventar respuesta |
-| B2-P04 — segundo bloque | No recuperada | No determinable | Sin respuesta, enunciado ni opciones | NO VERIFICABLE | No inventar respuesta |
-| B2-P05 — segundo bloque | No recuperada | No determinable | Sin respuesta, enunciado ni opciones | NO VERIFICABLE | No inventar respuesta |
+| B2-P01 — caso práctico 1, tema no recuperado | A; marcada históricamente como probablemente errónea | No determinable; no se confirma ni reemplaza por conjetura | Enunciado y opciones no recuperados | REVISIÓN PRIORITARIA / NO VERIFICABLE | Conservar A solo como dato histórico; resolver desde captura original |
+| B2-P02 — caso práctico 2 | No recuperada | No determinable | Sin respuesta, enunciado ni opciones | NO VERIFICABLE | No inventar respuesta |
+| B2-P03 — caso práctico 3 | No recuperada | No determinable | Sin respuesta, enunciado ni opciones | NO VERIFICABLE | No inventar respuesta |
+| B2-P04 — caso práctico 4 | No recuperada | No determinable | Sin respuesta, enunciado ni opciones | NO VERIFICABLE | No inventar respuesta |
+| B2-P05 — caso práctico 5 | No recuperada | No determinable | Sin respuesta, enunciado ni opciones | NO VERIFICABLE | No inventar respuesta |
 
 **Resultado al 29-nov:** 30 ítems registrados; 0 plenamente verificados a nivel de pregunta y opción; 1 cita histórica expresamente incorrecta (B1-P14, art. 71); B1-P25 conserva una ambigüedad interpretativa adicional entre la Ley y el Reglamento.
 
