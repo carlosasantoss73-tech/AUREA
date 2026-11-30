@@ -5,26 +5,32 @@ const REQUIRED_SECTIONS = [
   "Confianza"
 ] as const;
 
-function isHeading(line: string, heading: string): boolean {
+function headingPattern(heading: string): RegExp | null {
   switch (heading) {
     case "Fundamento verificable":
-      return /^\s*(?:\*\*Fundamento verificable:\*\*|\*\*Fundamento verificable\*\*\s*:|Fundamento verificable\s*:)/i.test(line);
+      return /^\s*(?:\*\*Fundamento verificable:\*\*|\*\*Fundamento verificable\*\*\s*:|Fundamento verificable\s*:)/i;
     case "Fuentes oficiales":
-      return /^\s*(?:\*\*Fuentes oficiales:\*\*|\*\*Fuentes oficiales\*\*\s*:|Fuentes oficiales\s*:)/i.test(line);
+      return /^\s*(?:\*\*Fuentes oficiales:\*\*|\*\*Fuentes oficiales\*\*\s*:|Fuentes oficiales\s*:)/i;
     case "Qué no se pudo verificar":
-      return /^\s*(?:\*\*Qué no se pudo verificar:\*\*|\*\*Qué no se pudo verificar\*\*\s*:|Qué no se pudo verificar\s*:)/i.test(line);
+      return /^\s*(?:\*\*Qué no se pudo verificar:\*\*|\*\*Qué no se pudo verificar\*\*\s*:|Qué no se pudo verificar\s*:)/i;
     case "Confianza":
-      return /^\s*(?:\*\*Confianza:\*\*|\*\*Confianza\*\*\s*:|Confianza\s*:)/i.test(line);
+      return /^\s*(?:\*\*Confianza:\*\*|\*\*Confianza\*\*\s*:|Confianza\s*:)/i;
     default:
-      return false;
+      return null;
   }
+}
+
+function isHeading(line: string, heading: string): boolean {
+  return headingPattern(heading)?.test(line) ?? false;
 }
 
 function sectionText(answer: string, heading: string): string {
   const lines = answer.split(/\r?\n/);
   const start = lines.findIndex(line => isHeading(line, heading));
   if (start < 0) return "";
-  const content: string[] = [];
+  const pattern = headingPattern(heading);
+  const firstLineContent = pattern ? lines[start].replace(pattern, "").trim() : "";
+  const content: string[] = firstLineContent ? [firstLineContent] : [];
   for (const line of lines.slice(start + 1)) {
     if (REQUIRED_SECTIONS.some(next => isHeading(line, next))) break;
     content.push(line);
