@@ -93,14 +93,14 @@ LOSNCP art. 95: la liquidación pone fin al negocio jurídico; el pago efectivo 
 | B1-P22 — solo se recuperó la letra | C | No determinable | Sin enunciado, opciones ni fuente | NO VERIFICABLE | La explicación posterior no sustituye cotejo literal |
 | B1-P23 — solo se recuperó la letra | D | No determinable | Sin enunciado, opciones ni fuente | NO VERIFICABLE | No inferir texto desde la letra |
 | B1-P24 — solo se recuperó la letra | A | No determinable | Sin enunciado, opciones ni fuente | NO VERIFICABLE | No inferir texto desde la letra |
-| B1-P25 — liquidación/extinción | B inicialmente; luego A | A compatible si pregunta cuándo termina el negocio jurídico; pago efectivo extingue absolutamente obligaciones | LOSNCP art. 95; Reglamento art. 414 | CORRECCIÓN HISTÓRICA CON SOPORTE; PENDIENTE | Separar liquidación de pago efectivo |
+| B1-P25 — liquidación/extinción | B inicialmente; luego A | No se valida A: existe tensión entre LOSNCP art. 95 (liquidación pone fin al negocio; pago efectivo extingue absolutamente obligaciones y finaliza el negocio) y el art. 414 del Reglamento (atribuye a la liquidación el agotamiento de responsabilidades y obligaciones) | LOSNCP art. 95; Reglamento art. 414; prevalencia de la Ley | AMBIGUA / PENDIENTE DE ENUNCIADO Y OPCIONES | Distinguir cierre/liquidación de extinción absoluta por pago; no presentar la letra A como verificada |
 | B2-P01 — segundo bloque, tema no recuperado | A; marcada históricamente como probablemente errónea | No determinable; no se confirma ni reemplaza por conjetura | Enunciado y opciones no recuperados | REVISIÓN PRIORITARIA / NO VERIFICABLE | Conservar A solo como dato histórico; resolver desde captura original |
 | B2-P02 — segundo bloque | No recuperada | No determinable | Sin respuesta, enunciado ni opciones | NO VERIFICABLE | No inventar respuesta |
 | B2-P03 — segundo bloque | No recuperada | No determinable | Sin respuesta, enunciado ni opciones | NO VERIFICABLE | No inventar respuesta |
 | B2-P04 — segundo bloque | No recuperada | No determinable | Sin respuesta, enunciado ni opciones | NO VERIFICABLE | No inventar respuesta |
 | B2-P05 — segundo bloque | No recuperada | No determinable | Sin respuesta, enunciado ni opciones | NO VERIFICABLE | No inventar respuesta |
 
-**Resultado:** 30 ítems registrados; 0 plenamente verificados a nivel de pregunta y opción; 1 cita histórica expresamente incorrecta (B1-P14, art. 71); los demás siguen pendientes por falta de texto/opciones o por depender del supuesto exacto.
+**Resultado al 29-nov:** 30 ítems registrados; 0 plenamente verificados a nivel de pregunta y opción; 1 cita histórica expresamente incorrecta (B1-P14, art. 71); B1-P25 conserva una ambigüedad interpretativa adicional entre la Ley y el Reglamento.
 
 ## 4. Artículos del historial contrastados, pero no asignables a un ítem
 
@@ -156,7 +156,7 @@ Para cada procedimiento concreto debe verificarse la fecha de inicio, el régime
 - Mostrar páginas oficiales, PDF efectivamente recuperados y PDF no consultados.
 - Documentar que no existe almacenamiento persistente de imágenes ni respuestas.
 
-**Limitación:** las instrucciones del prompt reducen el riesgo, pero no validan el formato de manera determinista. Solo se podrá declarar probado después de ejecutar capturas reales y comprobar que no haya varias letras, fuentes no leídas o respuestas contradictorias.
+**Limitación al 29-nov:** las instrucciones del prompt por sí solas no validaban el formato de manera determinista. El avance de 30-nov añade un control posterior al modelo para la unicidad del encabezado y la correspondencia de la URL citada con una fuente recuperada. Aun así, no demuestra exactitud jurídica ni garantiza que el modelo detecte todas las capturas con varias preguntas; esa condición exige prueba con imágenes reales.
 
 ## 7. Pruebas de aceptación antes de la prueba final
 
@@ -179,3 +179,56 @@ Para cada procedimiento concreto debe verificarse la fecha de inicio, el régime
 **CI:** AUREA P0 #1129 SUCCESS (Typecheck y Tests); SP Examenes Pilot Check #98 SUCCESS (bundle Worker dry-run sin despliegue); Conchita Typecheck Diagnostic #533 SUCCESS.
 
 **SIGUIENTE ACCIÓN:** ejecutar las ocho condiciones de aceptación con capturas reales y cerrar la auditoría jurídica cuando se recupere el material original que no aparece en las fuentes de continuidad accesibles.
+
+
+## 9. Addendum de auditoría — 2026-11-30
+
+### H8 — B1-P25: tensión normativa entre liquidación y pago efectivo
+
+La lectura directa de los textos oficiales confirma una ambigüedad que obliga a retirar la validación provisional de la letra A:
+
+- **LOSNCP art. 95:** dispone primero que la liquidación pone fin al negocio jurídico; a continuación señala que solo con el pago efectivo de los valores liquidados se extinguen absolutamente las obligaciones y finaliza el negocio jurídico.
+- **Reglamento art. 414:** dice que solo con la liquidación se pone fin al negocio jurídico y añade que ésta significa el agotamiento de la responsabilidad y obligaciones del contratista.
+
+La última frase del Reglamento no puede usarse para suprimir el requisito de pago efectivo que contiene la Ley. La lectura prudente distingue el cierre/liquidación contractual de la extinción absoluta de las obligaciones. Como el enunciado y las opciones de P25 no están disponibles, no se puede saber cuál de esas dos ideas preguntaba el examen.
+
+**Corrección de matriz:** B1-P25 pasa a AMBIGUA / PENDIENTE DE ENUNCIADO Y OPCIONES. La secuencia histórica B→A se conserva como dato, pero A deja de presentarse como respuesta jurídicamente confirmada.
+
+### H9 — Confirmación literal de las referencias normativas críticas
+
+Se verificaron directamente los PDFs oficiales consolidados:
+
+- Reglamento art. 71: desagregación tecnológica en obras; no regula ejecución de garantías.
+- Reglamento art. 60: certificado UAFE, con inciso final añadido por Decreto Ejecutivo 461.
+- Reglamento art. 332 numerales 1 y 4: anticipo de hasta 100% en contratación directa con aerolínea; agencia de viajes solo por razones técnicas y operativas, mediante régimen común.
+- Reglamento art. 354: subcontratación y deber de verificar que no exista intermediación.
+- Reglamento art. 356: suspensión temporal del plazo contractual, sustituido por Decreto 461.
+- Reglamento arts. 408–410: causales adicionales, resolución y efectos de terminación unilateral; art. 410 prevé diez días para el pago del contratista y, si no paga, diez días para ejecución/pago por el garante.
+- Reglamento arts. 414–415: liquidación y plazo máximo de cinco días para remitir información al SERCOP tras la declaratoria.
+
+La LOSNCP consolidada alojada por SERCOP indica última reforma 07-oct-2025. El Reglamento consolidado indica última reforma 30-jul-2026. La página oficial de normativa SERCOP consultada muestra el Decreto 461 como vigente y la Resolución R.E-SERCOP-2026-0006 como vigente para materias específicas de transición; no se debe extrapolar esta última a cualquier pregunta contractual.
+
+### H10 — El protocolo necesitaba un control mecánico, no solo instrucciones al modelo
+
+La revisión del código encontró que el PR ya incluía reglas de prompt para una captura/un ítem/una respuesta, pero no impedía por código que el modelo devolviera dos encabezados de respuesta, una letra contradictoria en el fundamento o una URL inventada/no recuperada. La guardia anterior solo trataba ciertas afirmaciones no verificadas sobre subsanabilidad.
+
+**Cambio incorporado en esta rama:**
+- nuevo `response-contract.ts` aplicado a las dos rutas de proveedor;
+- admite una sola cabecera `Respuesta: A–D — texto`, `Respuesta directa:` o `NO CONCLUYENTE`;
+- rechaza cabeceras múltiples y contradicciones explícitas de letra;
+- para respuestas afirmativas exige fundamento, fuentes, qué no se verificó, confianza y al menos una URL que figure entre las fuentes realmente recuperadas;
+- si el formato o la trazabilidad fallan, convierte la salida en NO CONCLUYENTE y muestra solo fuentes realmente recuperadas;
+- pruebas unitarias para respuesta única, respuesta abierta, cabeceras múltiples, letra contradictoria, URL no recuperada, formato inválido y secciones faltantes.
+
+**Límite restante:** la detección de dos preguntas independientes dentro de una misma imagen continúa dependiendo de la interpretación visual del modelo y de una prueba de aceptación real. El control nuevo garantiza la forma de la respuesta emitida, no que el modelo haya interpretado correctamente la imagen ni que la conclusión jurídica sea correcta.
+
+### H11 — Estado de verificación técnica actualizado
+
+En la revisión del 30-nov, el commit de la rama anterior registró:
+- Conchita Typecheck Diagnostic #534: SUCCESS.
+- SP Examenes Pilot Check #99: SUCCESS.
+- AUREA P0 #1130: SUCCESS.
+
+Esos resultados corresponden al commit anterior a este addendum y no prueban todavía los nuevos cambios del control de respuesta. Se requiere CI posterior a este commit. No se despliega producción ni se fusiona automáticamente.
+
+**Siguiente paso:** esperar CI de este commit y ejecutar las pruebas de aceptación con capturas reales. La matriz sigue en 0/30 plenamente verificadas porque no se recuperaron enunciados y opciones originales.
