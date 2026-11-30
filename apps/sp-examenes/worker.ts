@@ -2,6 +2,7 @@ import PAGE from "./public/index.html";
 
 import { summarizePdfRetrieval } from "./pdf-retrieval.js";
 import { enforceEvidenceGate } from "./evidence-gate.js";
+import { enforceSingleAnswerContract } from "./response-contract.js";
 
 interface Env {
   GEMINI_API_KEY: string;
@@ -183,6 +184,14 @@ export default {
       "\nESTADO: " + (s.ok ? "consultada" : "no disponible") + "\nCONTENIDO EXTRAÍDO:\n" +
       (s.text || "[No fue posible leer esta página en vivo.]") + "\n"
     ).join("\n---\n");
+    const verifiedSourceUrls = Array.from(new Set([
+      ...goodSources.map(source => source.url),
+      ...retrievedDocs.map(document => document.url)
+    ]));
+    const verifiedSourceLines = [
+      ...goodSources.map(source => source.title + " — " + source.url + " — consultada " + source.checkedAt),
+      ...retrievedDocs.map(document => document.title + " — " + document.url + " — PDF recuperado")
+    ];
 
     const system = "Eres SP EXÁMENES, tutor de práctica para preguntas de contratación pública del Ecuador. Responde en español claro, con precisión y sin inventar.\n" +
       "REGLAS OBLIGATORIAS:\n" +
@@ -338,7 +347,7 @@ export default {
                 : Array.isArray(content) ? content.map(part => part.text || "").join("\n").trim() : "";
               if (answer) {
                 return Response.json({
-                  answer: enforceEvidenceGate(answer),
+                  answer: enforceSingleAnswerContract(enforceEvidenceGate(answer), verifiedSourceUrls, verifiedSourceLines),
                   sources: goodSources.map(s => ({ title: s.title, url: s.url, checkedAt: s.checkedAt })),
                   sourceStatus,
                   modelAttempts: modelTimings.length,
@@ -383,7 +392,7 @@ export default {
         }, { status: overload ? 503 : 502 });
       }
       return Response.json({
-        answer: enforceEvidenceGate(answer),
+        answer: enforceSingleAnswerContract(enforceEvidenceGate(answer), verifiedSourceUrls, verifiedSourceLines),
         sources: goodSources.map(s => ({ title: s.title, url: s.url, checkedAt: s.checkedAt, type: "live_page" })),
         sourceStatus: sourceStatus,
         modelAttempts: modelTimings.length,
