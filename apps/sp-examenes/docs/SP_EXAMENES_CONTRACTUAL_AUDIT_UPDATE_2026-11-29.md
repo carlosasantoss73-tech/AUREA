@@ -81,7 +81,7 @@ LOSNCP art. 95: la liquidación pone fin al negocio jurídico; el pago efectivo 
 | B1-P08 — tres meses | A — 3 meses | No determinable | Enunciado, supuesto y artículo no recuperados | NO VERIFICABLE | Identificar hecho inicial y unidad de cómputo antes de validar |
 | B1-P09 — anticipo del 100% | C — 100% del anticipo | Condicional: la entidad puede conceder el 100% solo en contratación directa con aerolínea; si opta por ello, se requieren las garantías respectivas antes de firmar | Reglamento arts. 332.1 y 333.5 | COTEJO PARCIAL | No es obligatorio ni aplica a agencias; distinguir el mecanismo y la garantía previa |
 | B1-P10 — incumplimiento de obligaciones contractuales | A — Incumplimiento de obligaciones contractuales | Puede ser causal en el supuesto legal; no toda falta termina automáticamente el contrato | LOSNCP arts. 106.4, 108 y 109 | COTEJO PARCIAL | Comprobar causal, notificación y oportunidad de remediar |
-| B1-P11 — entidad contratante | A — Entidad contratante | Condicional: respalda quién declara suspensión temporal del plazo | Reglamento art. 356 | COTEJO PARCIAL | Vincular la respuesta al verbo y supuesto exactos |
+| B1-P11 — entidad contratante | A — Entidad contratante | Ambigua: art. 356 atribuye a la entidad la facultad general de suspender; art. 358.2 exige que la resolución la emita la máxima autoridad o su delegado | Reglamento arts. 356 y 358.1–3 | AMBIGUA / LETRA NO CONFIRMADA | Distinguir quién tiene la facultad, quién firma la resolución y quién emite los informes; no responder solo «entidad contratante» sin el verbo exacto |
 | B1-P12 — garantías por valor otorgado | D — Garantías por valor otorgado | Condicional: garantía por anticipo igual al valor del anticipo | LOSNCP art. 86; Reglamento art. 346 (vigencia/reducción); art. 352 regula el anticipo, no la garantía | COTEJO PARCIAL | Distinguir garantía de anticipo, fiel cumplimiento y técnica |
 | B1-P13 — porcentaje del contrato principal | D — 15% | No general: 8% complementarios; 15% en supuestos específicos de obras o consultoría; excepción hasta 35% | LOSNCP art. 101 | AMBIGUA / NO VALIDADA | Identificar objeto y suma antes de escoger 8%, 15% o 35% |
 | B1-P14 — ejecución de garantías | C — Ejecución de garantías; se citó art. 71 | La cita art. 71 es incorrecta; opción correcta no determinable sin supuesto | LOSNCP arts. 84, 88 y 109; Reglamento art. 410 | CITA HISTÓRICA INCORRECTA / PENDIENTE | Retirar art. 71; seleccionar norma según ejecución inmediata, póliza o terminación |
@@ -316,3 +316,15 @@ El código anterior solo exigía que al menos una URL de la sección “Fuentes 
 - Hallazgos jurídicos: correcciones y precisiones sobre B1-P02, P04, P09, P13, P14, P15 y P25; no se valida ninguna letra por falta de material literal.
 - Protocolo: el control de URL se endureció; la detección visual de varias preguntas sigue siendo un límite.
 - No se desplegó producción ni se fusionó este PR.
+
+
+### H16 — B1-P11: precisar quién suspende y quién firma la resolución
+
+El Reglamento vigente distingue tres actuaciones:
+- **Art. 356:** la entidad contratante puede declarar la suspensión del plazo como medida temporal y excepcional, mediante motivación.
+- **Art. 358.1:** el administrador del contrato emite el informe técnico-económico motivado; en contratos de obra se requiere además informe previo y favorable del fiscalizador.
+- **Art. 358.2:** la resolución administrativa que declara la suspensión la emite la máxima autoridad o su delegado.
+- **Art. 358.3:** la resolución se notifica al contratista y al fiscalizador, si lo hubiere, dentro de tres días.
+
+Por tanto, la respuesta histórica A — «Entidad contratante» solo puede aceptarse si el enunciado pregunta por la facultad general. Si pregunta quién expide o suscribe la resolución, la formulación precisa es «máxima autoridad o su delegado». Sin la pregunta y opciones originales, B1-P11 queda AMBIGUA / LETRA NO CONFIRMADA.
+
