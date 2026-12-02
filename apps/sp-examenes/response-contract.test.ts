@@ -86,4 +86,30 @@ describe("enforceSingleAnswerContract", () => {
     expect(result).toMatch(/^NO CONCLUYENTE/);
     expect(result).toContain("faltan secciones");
   });
+
+  it("rejects an unverified extra URL even when a verified URL is also present", () => {
+    const result = enforceSingleAnswerContract(
+      answer("Respuesta: A — Opción A").replace(
+        "Fuentes oficiales:\n",
+        "Fuentes oficiales:\nhttps://example.test/fake.pdf\n"
+      ),
+      [URL],
+      VERIFIED
+    );
+    expect(result).toMatch(/^NO CONCLUYENTE/);
+    expect(result).toContain("una o más URL");
+  });
+
+  it("rejects an unverified URL anywhere in the answer, not only in the sources section", () => {
+    const result = enforceSingleAnswerContract(
+      answer("Respuesta: B — Opción B").replace(
+        "Fundamento verificable:",
+        "Fundamento verificable: consultar también https://example.test/unverified.pdf."
+      ),
+      [URL],
+      VERIFIED
+    );
+    expect(result).toMatch(/^NO CONCLUYENTE/);
+    expect(result).toContain("una o más URL");
+  });
 });
