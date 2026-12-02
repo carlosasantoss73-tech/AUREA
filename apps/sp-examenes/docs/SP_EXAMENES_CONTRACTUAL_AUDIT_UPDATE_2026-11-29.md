@@ -71,15 +71,15 @@ LOSNCP art. 95: la liquidación pone fin al negocio jurídico; el pago efectivo 
 
 | Ítem / pregunta recuperada | Respuesta entregada | Respuesta verificada con evidencia disponible | Fundamento y fuente oficial | Estado | Corrección preventiva |
 |---|---|---|---|---|---|
-| B1-P01 — agencias de viaje | A — Agencias de viaje | Condicional: agencia por razones técnicas y operativas; letra no confirmada | Reglamento art. 332.4 | COTEJO PARCIAL | No es vía automática; comprobar el supuesto y régimen común |
+| B1-P01 — agencias de viaje | A — Agencias de viaje | Condicional: agencia por razones técnicas y operativas; letra no confirmada | Reglamento arts. 332.4 y 335 | COTEJO PARCIAL | No es vía automática; comprobar el supuesto y régimen común |
 | B1-P02 — certificado UAFE | B — Certificado UAFE | Regla condicional confirmada; letra no confirmada | Reglamento art. 60; Decreto 461 art. 9 | COTEJO PARCIAL | Verificar actividad sujeta a reporte, RUC y plazo; no aplica a todo contratista |
 | B1-P03 — Ministerio de Economía y Finanzas | D — Ministerio de Economía y Finanzas | No determinable | Enunciado y norma no recuperados | NO VERIFICABLE | No validar por el nombre de una institución |
-| B1-P04 — intermediación de proveedores | A — Intermediación de proveedores | Prohibición general identificada; letra depende de enunciado y excepción | LOSNCP Disposición General Segunda y art. 38.6; Reglamento art. 354 | COTEJO PARCIAL | Citar Disposición General Segunda para la prohibición; art. 354 para subcontratación |
+| B1-P04 — intermediación de proveedores | A — Intermediación de proveedores | Prohibición general identificada; letra depende de enunciado y excepción | LOSNCP Disposición General Segunda y art. 91; Reglamento art. 354; art. 38.6 solo para el supuesto interadministrativo | COTEJO PARCIAL | Citar Disposición General Segunda para la prohibición general; art. 91 para límites de subcontratación; art. 354 para su control |
 | B1-P05 — ejecución de obras | C — Ejecución de obras | No determinable | Enunciado y opciones no recuperados | NO VERIFICABLE | No inferir la regla desde el resumen |
 | B1-P06 — avance físico y liquidación financiera/contable | A — Avance físico y liquidación financiera/contable | La descripción coincide con art. 410; letra no confirmada | Reglamento art. 410 | COTEJO PARCIAL | Si pregunta por resolución de terminación unilateral, incluir ambos elementos y el plazo de pago |
 | B1-P07 — contratista incumplido | B inicialmente; luego D — Contratista incumplido | D es compatible con terminación unilateral; no con falta de suscripción | Reglamento arts. 409 y 415; LOSNCP art. 106 | CORRECCIÓN HISTÓRICA SUSTENTADA; ÍTEM PENDIENTE | Distinguir contratista incumplido de adjudicatario fallido; conservar cambio B→D |
 | B1-P08 — tres meses | A — 3 meses | No determinable | Enunciado, supuesto y artículo no recuperados | NO VERIFICABLE | Identificar hecho inicial y unidad de cómputo antes de validar |
-| B1-P09 — anticipo del 100% | C — 100% del anticipo | Condicional: hasta 100% solo en contratación directa con aerolínea | Reglamento art. 332.1 y numeral 4 | COTEJO PARCIAL | No extender el numeral 1 a agencias de viaje |
+| B1-P09 — anticipo del 100% | C — 100% del anticipo | Condicional: la entidad puede conceder hasta 100% solo en contratación directa con aerolínea; si opta por ello, se requieren las garantías respectivas antes de firmar | Reglamento arts. 332.1 y 333.5 | COTEJO PARCIAL | No es obligatorio ni aplica a agencias; distinguir el mecanismo y la garantía previa |
 | B1-P10 — incumplimiento de obligaciones contractuales | A — Incumplimiento de obligaciones contractuales | Puede ser causal en el supuesto legal; no toda falta termina automáticamente el contrato | LOSNCP arts. 106.4, 108 y 109 | COTEJO PARCIAL | Comprobar causal, notificación y oportunidad de remediar |
 | B1-P11 — entidad contratante | A — Entidad contratante | Condicional: respalda quién declara suspensión temporal del plazo | Reglamento art. 356 | COTEJO PARCIAL | Vincular la respuesta al verbo y supuesto exactos |
 | B1-P12 — garantías por valor otorgado | D — Garantías por valor otorgado | Condicional: garantía por anticipo igual al valor del anticipo | LOSNCP art. 86; Reglamento art. 346 (vigencia/reducción); art. 352 regula el anticipo, no la garantía | COTEJO PARCIAL | Distinguir garantía de anticipo, fiel cumplimiento y técnica |
@@ -95,7 +95,7 @@ LOSNCP art. 95: la liquidación pone fin al negocio jurídico; el pago efectivo 
 | B1-P22 — solo se recuperó la letra | C | No determinable | Sin enunciado, opciones ni fuente | NO VERIFICABLE | La explicación posterior no sustituye cotejo literal |
 | B1-P23 — solo se recuperó la letra | D | No determinable | Sin enunciado, opciones ni fuente | NO VERIFICABLE | No inferir texto desde la letra |
 | B1-P24 — solo se recuperó la letra | A | No determinable | Sin enunciado, opciones ni fuente | NO VERIFICABLE | No inferir texto desde la letra |
-| B1-P25 — liquidación/extinción | B inicialmente; luego A | No se valida A: existe tensión entre LOSNCP art. 95 (liquidación pone fin al negocio; pago efectivo extingue absolutamente obligaciones y finaliza el negocio) y el art. 414 del Reglamento (atribuye a la liquidación el agotamiento de responsabilidades y obligaciones) | LOSNCP art. 95; Reglamento art. 414; prevalencia de la Ley | AMBIGUA / PENDIENTE DE ENUNCIADO Y OPCIONES | Distinguir cierre/liquidación de extinción absoluta por pago; no presentar la letra A como verificada |
+| B1-P25 — liquidación/extinción | B inicialmente; luego A | No se valida A: LOSNCP art. 94 define el contenido de la liquidación; art. 95 dispone que la liquidación pone fin al negocio jurídico y que el pago efectivo extingue absolutamente las obligaciones. Reglamento art. 414 atribuye a la liquidación el agotamiento de responsabilidades y obligaciones, lo que debe leerse subordinado a la Ley | LOSNCP arts. 94–95; Reglamento art. 414; prevalencia de la Ley | AMBIGUA / PENDIENTE DE ENUNCIADO Y OPCIONES | Distinguir liquidación, cierre del negocio y extinción absoluta por pago; no presentar la letra A como verificada |
 | B2-P01 — caso práctico 1, tema no recuperado | A; marcada históricamente como probablemente errónea | No determinable; no se confirma ni reemplaza por conjetura | Enunciado y opciones no recuperados | REVISIÓN PRIORITARIA / NO VERIFICABLE | Conservar A solo como dato histórico; resolver desde captura original |
 | B2-P02 — caso práctico 2 | No recuperada | No determinable | Sin respuesta, enunciado ni opciones | NO VERIFICABLE | No inventar respuesta |
 | B2-P03 — caso práctico 3 | No recuperada | No determinable | Sin respuesta, enunciado ni opciones | NO VERIFICABLE | No inventar respuesta |
@@ -248,18 +248,23 @@ Esos resultados corresponden al commit anterior a este addendum y no prueban tod
 | B1-P15 | D — 5 días | No se confirma la letra: hay al menos dos plazos de cinco días con disparadores distintos. RGLOSNCP art. 408.1: el contratista notifica a la entidad cambios de propiedad dentro de 5 días desde que ocurren. RGLOSNCP art. 415: la entidad remite al SERCOP la información para el registro dentro de 5 días desde la notificación del acto que declara adjudicatario fallido o contratista incumplido. El art. 415 fue sustituido por el art. 47 del Decreto 461. | RGLOSNCP vigente, arts. 408.1 y 415; Decreto 461, art. 47. [PDF oficial consolidado](https://portal.compraspublicas.gob.ec/sercop/wp-content/uploads/2026/08/REGLAMENTO-DE-LA-LEY-ORGANICA-SISTEMA-NACIONAL-CONTRATACION-PUBLICA.pdf) | AMBIGUA: falta el hecho que inicia el cómputo. | Nunca contestar solo “cinco días”. Nombrar quién debe actuar, qué remite/notifica y desde qué evento se cuenta el término. |
 | B1-P25 | B→A (corrección histórica) | No se confirma la letra. LOSNCP art. 95: la liquidación pone fin al negocio jurídico; el pago efectivo de los valores liquidados extingue absolutamente las obligaciones y finaliza el negocio jurídico. RGLOSNCP art. 414: la terminación por recepción presunta u otra causal no extingue totalmente las obligaciones; la liquidación pone fin al negocio jurídico y el artículo la vincula al agotamiento de responsabilidad/obligaciones del contratista. | LOSNCP art. 95 y RGLOSNCP art. 414. [LOSNCP oficial](https://portal.compraspublicas.gob.ec/sercop/wp-content/uploads/2025/12/LOSNCP.pdf) · [Reglamento oficial consolidado](https://portal.compraspublicas.gob.ec/sercop/wp-content/uploads/2026/08/REGLAMENTO-DE-LA-LEY-ORGANICA-SISTEMA-NACIONAL-CONTRATACION-PUBLICA.pdf) | AMBIGUA: tensión de formulación entre Ley y Reglamento; falta el texto literal. | Separar “poner fin al negocio jurídico” de “extinción absoluta de obligaciones por pago efectivo”. Aplicar jerarquía normativa; no usar el art. 414 para borrar el segundo inciso del art. 95 de la Ley. |
 
-### Discordancia transversal de fuentes: Oficios Circulares 2026
+### Discordancia transversal de fuentes: Oficios Circulares 2026 — corregida el 02-dic-2026
 
-1. La ficha del índice oficial de Oficios Circulares 2026 resume la Circular 0004-C y la 0001-C como directrices de planificación. Las copias consultadas de los documentos muestran otra materia: la 0004-C (18-ago-2026) versa sobre obligatoriedad y lineamientos de Certificación de Competencias por Fases; la 0001-C (02-mar-2026) versa sobre cumplimiento de disposiciones del SERCOP / Régimen Especial. La 0005-C (25-sep-2026) confirma la obligatoriedad de la certificación por fases y remite expresamente a los lineamientos de la 0004-C. El runtime conserva ambas circulares para preguntas de certificación, pero debe distinguir el contenido del PDF de la ficha/resumen del índice.
-2. Hay una discordancia jurídica adicional en la referencia de la Circular 0001-C: la copia consultada muestra “Art. 32 (2) LOSNCP” y “Art. 130 RGLOSNCP”. En la LOSNCP vigente, el art. 32 numeral 2 regula la cancelación del procedimiento por reforma sustancial que cambie el objeto; el régimen especial de defensa, orden público y seguridad está en el art. 38 numeral 2. El RGLOSNCP vigente desarrolla ese régimen en los arts. 129 a 135. No se debe corregir silenciosamente la cita de la circular ni repetirla como si fuera correcta: marcar la discrepancia y fundamentar cualquier respuesta en la Ley y el Reglamento vigentes.
+La consulta directa de la ficha oficial SERCOP y del índice oficial de Oficios Circulares 2026 confirma:
 
-Fuentes consultadas:
+- **0001-C (02-mar-2026):** la ficha oficial la describe como directriz de planificación oportuna.
+- **0004-C (18-ago-2026):** la ficha oficial la describe como directriz de planificación oportuna.
+- **0005-C (25-sep-2026):** la ficha oficial la describe como obligatoriedad de certificación por competencias por fases y determinación de perfiles institucionales.
+
+Esto contradice las afirmaciones heredadas en el prompt del Worker y en la versión anterior de esta matriz, que atribuían a copias secundarias los asuntos de régimen especial a la 0001-C y certificación por fases a la 0004-C. En esta ejecución no se logró recuperar el contenido íntegro de los PDF oficiales 0001-C y 0004-C; por tanto, no se puede afirmar que el cuerpo de esos documentos contradiga la ficha oficial. La ficha del índice es evidencia del asunto registrado, no sustituto del PDF firmado.
+
+**Corrección preventiva:** no citar 0001-C como fundamento de régimen especial ni 0004-C como fundamento de certificación por fases. Para certificación, utilizar 0005-C solo si el PDF oficial fue recuperado; para régimen especial, fundamentar directamente en LOSNCP art. 38 y Reglamento arts. 129–135. Si el PDF firmado recuperado contradice la ficha oficial, exponer la discrepancia y no escoger una versión sin revisión documental íntegra.
+
+Fuentes oficiales:
 - [Índice oficial SERCOP — Oficios Circulares 2026](https://portal.compraspublicas.gob.ec/sercop/cat_normativas/OficiosCirculares2026)
-- [Circular 0001-C, copia consultada](https://vlex.ec/vid/circular-n-sercop-sercop-1133259311)
-- [Circular 0004-C, copia consultada](https://vlex.ec/vid/circular-n-sercop-sercop-1133258919)
-- [Circular 0005-C, copia consultada](https://vlex.ec/vid/circular-n-sercop-sercop-1136518697)
-- [LOSNCP vigente, arts. 32 y 38](https://portal.compraspublicas.gob.ec/sercop/wp-content/uploads/2025/12/LOSNCP.pdf)
-- [RGLOSNCP consolidado, última reforma 30-jul-2026, arts. 129-135, 408 y 415](https://portal.compraspublicas.gob.ec/sercop/wp-content/uploads/2026/08/REGLAMENTO-DE-LA-LEY-ORGANICA-SISTEMA-NACIONAL-CONTRATACION-PUBLICA.pdf)
+- [Ficha oficial SERCOP — Circular 0004-C](https://portal.compraspublicas.gob.ec/sercop/normativa/OficiosCirculares2026/https-portal-compraspublicas-gob-ec-sercop-wp-content-uploads-2026-08-sercop-sercop-2026-0004-c-1-pdf)
+- [LOSNCP vigente — arts. 32 y 38](https://portal.compraspublicas.gob.ec/sercop/wp-content/uploads/2025/12/LOSNCP-20251007.pdf)
+- [Reglamento consolidado — arts. 129–135](https://portal.compraspublicas.gob.ec/sercop/wp-content/uploads/2026/08/REGLAMENTO-DE-LA-LEY-ORGANICA-SISTEMA-NACIONAL-CONTRATACION-PUBLICA.pdf)
 
 ### Protocolo de captura: alcance real del control
 
@@ -277,3 +282,37 @@ No se recuperaron en esta revisión los 30 enunciados y opciones originales. Por
 2. Probar B1-P02 con el supuesto exacto de actividad reportable y plazo de ejecución.
 3. Ejecutar una prueba funcional real de una sola captura por pregunta y una captura con dos preguntas independientes para verificar que el Worker pide separar, no contesta en lote.
 4. No declarar validada ninguna letra solo por coincidencia con un resumen histórico o por CI PASS.
+
+
+## Addendum de auditoría — 2026-12-02
+
+### H12 — Corrección de una afirmación heredada sobre circulares
+
+La ficha oficial SERCOP consultada directamente y el índice oficial de Oficios Circulares 2026 clasifican 0001-C y 0004-C como directrices de planificación, y 0005-C como obligatoriedad de certificación por competencias por fases. El contenido íntegro de los PDF oficiales 0001-C y 0004-C no pudo recuperarse en esta ejecución. Por ello, las anteriores atribuciones de “régimen especial” a 0001-C y “certificación por fases” a 0004-C, basadas en copias secundarias, quedan **retiradas como afirmaciones verificadas**.
+
+**Impacto en runtime:** el Worker deja de adjuntar 0001-C para preguntas de régimen especial y deja de adjuntar 0004-C para preguntas de certificación. Mantiene 0005-C para certificación, pero solo puede utilizarse como fuente de contenido si su PDF oficial se recupera efectivamente. El régimen especial se fundamenta directamente en LOSNCP art. 38 y Reglamento arts. 129–135.
+
+### H13 — Precisión de pasajes aéreos
+
+- **B1-P01:** Reglamento art. 332 numeral 4 permite acudir a agencias por razones técnicas y operativas y exige régimen común; art. 335 desarrolla la misma regla bajo el título específico de agencias de viaje.
+- **B1-P09:** Reglamento art. 332 numeral 1 permite que la entidad conceda hasta el 100% de anticipo en contratación directa con aerolínea. No es obligatorio. Si la entidad opta por ese anticipo, el art. 333 numeral 5 exige las garantías respectivas antes de la firma del contrato.
+- **B1-P04:** se refuerza el fundamento con LOSNCP art. 91 (subcontratación parcial, RUP y límite del 30%), además de la Disposición General Segunda (prohibición general de intermediación, con excepciones expresas) y Reglamento art. 354.
+
+### H14 — B1-P25: referencia legal más precisa
+
+La LOSNCP art. 94 define la liquidación económico-contable y su contenido; el art. 95 regula sus efectos. Por tanto, para explicar la diferencia entre la liquidación y la extinción absoluta de obligaciones deben citarse **arts. 94 y 95**, además del Reglamento art. 414. El pago efectivo es la condición que el segundo inciso del art. 95 vincula a la extinción absoluta de las obligaciones.
+
+### H15 — Defecto real del validador de fuentes corregido
+
+El código anterior solo exigía que al menos una URL de la sección “Fuentes oficiales” coincidiera con una URL recuperada. Podía aceptar una respuesta que mezclara una URL válida con otra inventada o no recuperada.
+
+**Corrección aplicada en esta rama:** el contrato ahora extrae todas las URL de la respuesta, exige que todas coincidan con fuentes recuperadas en esta solicitud y exige al menos una URL verificada en la sección “Fuentes oficiales”. Si una sola URL no está verificada, la respuesta se convierte en NO CONCLUYENTE. Se añadieron pruebas para URL adicional no recuperada y URL no verificada fuera de la sección de fuentes.
+
+**Límite:** esta validación comprueba correspondencia de URL, no que el documento citado contenga exactamente el artículo o la regla invocada. Tampoco detecta determinísticamente varias preguntas independientes dentro de una misma imagen. Esa condición continúa requiriendo pruebas reales de visión y aceptación.
+
+### Estado al 02-dic-2026
+
+- Matriz: 30 ítems conservados; **0/30 plenamente verificados** con enunciado, opciones y letra original.
+- Hallazgos jurídicos: correcciones y precisiones sobre B1-P02, P04, P09, P13, P14, P15 y P25; no se valida ninguna letra por falta de material literal.
+- Protocolo: el control de URL se endureció; la detección visual de varias preguntas sigue siendo un límite.
+- No se desplegó producción ni se fusionó este PR.
