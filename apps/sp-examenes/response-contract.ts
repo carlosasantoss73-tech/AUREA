@@ -94,9 +94,18 @@ export function enforceSingleAnswerContract(
   }
 
   const sourceSection = sectionText(normalized, "Fuentes oficiales");
-  const hasRetrievedSource = verifiedSourceUrls.some(url => url && sourceSection.includes(url));
-  if (!hasRetrievedSource) {
-    return noConclusion("la fuente citada no coincide con ninguna URL oficial recuperada en esta solicitud.", verifiedSourceLines);
+  const extractUrls = (value: string): string[] =>
+    [...value.matchAll(/https?:\/\/[^\s<>"')\]]+/gi)]
+      .map(match => match[0].replace(/[),.;]+$/g, "").split("#", 1)[0]);
+  const normalizeUrl = (value: string): string =>
+    value.trim().replace(/[),.;]+$/g, "").split("#", 1)[0];
+  const citedUrls = extractUrls(normalized);
+  const sourceUrls = extractUrls(sourceSection);
+  const verifiedUrls = new Set(verifiedSourceUrls.filter(Boolean).map(normalizeUrl));
+  const everyUrlVerified = citedUrls.length > 0 && citedUrls.every(url => verifiedUrls.has(url));
+  const hasRetrievedSource = sourceUrls.length > 0 && sourceUrls.every(url => verifiedUrls.has(url));
+  if (!hasRetrievedSource || !everyUrlVerified) {
+    return noConclusion("una o más URL citadas no coinciden con fuentes recuperadas en esta solicitud.", verifiedSourceLines);
   }
 
   const confidenceSection = sectionText(normalized, "Confianza");
