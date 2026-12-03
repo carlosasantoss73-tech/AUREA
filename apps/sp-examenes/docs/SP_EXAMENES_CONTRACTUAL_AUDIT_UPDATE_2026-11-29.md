@@ -337,3 +337,41 @@ Por tanto, la respuesta histórica A — «Entidad contratante» solo puede acep
 - **B1-P15:** Reglamento art. 408 numeral 1 y art. 415 contienen plazos de cinco días con hechos disparadores distintos. El primero corre desde el cambio en la estructura de propiedad del contratista; el segundo desde la notificación del acto que declara adjudicatario fallido o contratista incumplido. La respuesta debe identificar actor, hecho y actuación.
 
 **Impacto preventivo en Worker:** se incorporaron reglas explícitas para diferenciar el anticipo especial de pasajes aéreos, la excepción de garantía del art. 108 numeral 7 y los dos plazos de cinco días. Son instrucciones de razonamiento; su eficacia real requiere prueba con preguntas y capturas originales.
+
+
+## Addendum de revisión independiente — 2026-12-03
+
+### H18 — La validación de respuesta única todavía no garantiza una sola opción semántica
+
+Se revisó el código actual de `response-contract.ts` (blob `11fb98e4e653a2b2228484a35af6f5542ac532e2`) y el Worker (blob `76842ac70e4a6fe3e5d6f779764d5944a9007bf0`).
+
+El validador exige una sola cabecera inicial con una letra A–D y rechaza una segunda cabecera formal o contradicciones explícitas redactadas como “respuesta correcta es…”. Sin embargo, no comprueba que el texto después de la letra corresponda exclusivamente a una opción ni detecta todas las menciones alternativas en lenguaje natural. Ejemplo de salida que su patrón inicial podría aceptar: `Respuesta: A — A o C, según la interpretación`, siempre que el resto cumpla secciones y URL. Tampoco valida semánticamente una respuesta directa abierta que contenga dos conclusiones incompatibles.
+
+**Estado:** control sintáctico parcial; no equivale a garantía de una única respuesta semántica.
+
+**Corrección preventiva:** añadir pruebas negativas para encabezados que incluyan “A o C”, “A/C”, “A y B” o texto de opción ambiguo; restringir el formato de primera línea a una sola letra y una sola opción sin conectores alternativos; añadir pruebas de contradicción en respuestas directas. Mantener NO CONCLUYENTE como salida ante cualquier ambigüedad. La validación automatizada debe complementarse con casos reales de imagen.
+
+### H19 — El README conserva una atribución normativa que contradice la corrección del Worker
+
+El README de `main`, sección “Registro de actualización normativa — 2026-10-30”, todavía afirma que Circular 0001-C trata del control de régimen especial y Circular 0004-C de certificación por competencias. En cambio, el prompt actualizado del Worker en la rama de PR #255 retiró esas atribuciones por falta de PDF oficial íntegro y sigue el índice oficial SERCOP: 0001-C y 0004-C aparecen como planificación oportuna; 0005-C como certificación por fases.
+
+**Estado:** documentación institucional inconsistente entre `main` y la rama de auditoría. No es correcto afirmar que todo el repositorio quedó corregido.
+
+**Corrección preventiva:** actualizar el README mediante un cambio separado o incluirlo en el mismo PR, dejando explícito que las antiguas atribuciones quedan retiradas como no verificadas hasta recuperar y leer los PDF firmados íntegros. No cambiar el estado de una circular basándose solo en su ficha.
+
+### H20 — La recuperación de fuentes tiene un límite operativo relevante
+
+El Worker consulta en vivo las páginas índice de LOSNCP, Reglamento, resoluciones y circulares; adicionalmente recupera los dos PDF legales consolidados. Los PDF específicos adicionales se seleccionan mediante palabras clave de la pregunta. Por ello, una reforma, resolución o circular no contemplada por esas reglas puede no adjuntarse aunque el índice se haya consultado. La ficha del índice no demuestra el contenido íntegro del documento.
+
+**Estado:** recuperación de normas primarias parcial y dependiente de reglas de selección; `sourceStatus: complete` significa que los recursos seleccionados respondieron, no que se recuperó toda la normativa pertinente a la pregunta.
+
+**Corrección preventiva:** definir `complete` como “todos los recursos seleccionados se recuperaron”, no como cobertura legal completa; mostrar el alcance de recuperación y bajar confianza cuando la pregunta dependa de una reforma o resolución específica no adjuntada. Antes de aceptar respuesta, confirmar que la norma aplicable por fecha de inicio y régimen transitorio está entre los documentos realmente recuperados.
+
+### Estado de revisión al 03-dic-2026
+
+- PR #255 sigue abierto, en borrador, no fusionado; head `2d51f3798325f3ede9f729ea213f9357324e0354`.
+- Los tres workflows de ese head están en SUCCESS: SP Examenes Pilot Check #117, AUREA P0 #1148 y Conchita Typecheck Diagnostic #552. Son resultados de CI del head del PR, no prueba funcional con captura real.
+- La matriz mantiene 30 ítems y 0/30 verificados íntegramente con enunciado, opciones y letra originales.
+- No se recuperaron las capturas originales en esta revisión. No se modificó producción ni se fusionó el PR.
+- Se confirma que la fecha del 05-dic-2026 figura en el calendario oficial de exámenes SERCOP; comprobar inscripción individual en el portal antes de la jornada.
+
