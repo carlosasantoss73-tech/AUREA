@@ -2,6 +2,7 @@ import PAGE from "./public/index.html";
 
 import { summarizePdfRetrieval } from "./pdf-retrieval.js";
 import { enforceEvidenceGate } from "./evidence-gate.js";
+import { enforceSingleAnswerContract } from "./response-contract.js";
 
 interface Env {
   GEMINI_API_KEY: string;
@@ -119,7 +120,6 @@ export default {
     ];
     if (/certificaci[oó]n|competencias|operador|perfil institucional|fases de certificaci[oó]n/i.test(qLower)) {
       selectedDocs.push({ title: "Circular SERCOP-SERCOP-2026-0005-C (25-sep-2026)", url: "https://portal.compraspublicas.gob.ec/sercop/wp-content/uploads/2026/09/SERCOP-SERCOP-2026-0005-C.pdf" });
-      selectedDocs.push({ title: "Circular SERCOP-SERCOP-2026-0004-C (18-ago-2026)", url: "https://portal.compraspublicas.gob.ec/sercop/wp-content/uploads/2026/08/SERCOP-SERCOP-2026-0004-C-1.pdf" });
     }
     if (/portal|rup|registro [uú]nico de proveedores|transici[oó]n|resoluci[oó]n 0006|art[ií]culo 28|herramienta tecnol[oó]gica/i.test(qLower)) {
       selectedDocs.push({ title: "Resolución R.E-SERCOP-2026-0006 (27-ago-2026; transición Portal y RUP)", url: "https://portal.compraspublicas.gob.ec/sercop/wp-content/uploads/2026/08/RESOLUCIO%CC%81N-Nro.-R.E-SERCOP-2026-0006.pdf" });
@@ -140,9 +140,7 @@ export default {
     if (/planificaci[oó]n|pac|certificaci[oó]n presupuestaria|estudio de mercado|convenio de pago/i.test(qLower)) {
       selectedDocs.push({ title: "Circular SERCOP-SERCOP-2026-0003-C (12-mar-2026; planificación y convenios de pago)", url: "https://portal.compraspublicas.gob.ec/sercop/wp-content/uploads/2026/03/SERCOP-SERCOP-2026-0003-C.pdf" });
     }
-    if (/r[eé]gimen especial|art[ií]culo 38|art\.? ?38|defensa nacional|seguridad ciudadana|fuerzas armadas|polic[ií]a nacional|rehabilitaci[oó]n social/i.test(qLower)) {
-      selectedDocs.push({ title: "Circular SERCOP-SERCOP-2026-0001-C (02-mar-2026; control de régimen especial del art. 38 numeral 2 LOSNCP)", url: "https://portal.compraspublicas.gob.ec/sercop/wp-content/uploads/2026/09/3.-SERCOP-SERCOP-2026-0001-C-1.pdf" });
-    }
+
     if (/cat[aá]logo electr[oó]nico|orden de compra|subasta inversa corporativa|f[aá]rmacos|bienes estrat[eé]gicos/i.test(qLower)) {
       selectedDocs.push({ title: "Circular SERCOP-SERCOP-2026-0002-C (06-mar-2026; órdenes de compra de Catálogo Electrónico)", url: "https://portal.compraspublicas.gob.ec/sercop/wp-content/uploads/2026/03/SERCOP-SERCOP-2026-0002-C-1.pdf" });
     }
@@ -183,6 +181,14 @@ export default {
       "\nESTADO: " + (s.ok ? "consultada" : "no disponible") + "\nCONTENIDO EXTRAÍDO:\n" +
       (s.text || "[No fue posible leer esta página en vivo.]") + "\n"
     ).join("\n---\n");
+    const verifiedSourceUrls = Array.from(new Set([
+      ...goodSources.map(source => source.url),
+      ...retrievedDocs.map(document => document.url)
+    ]));
+    const verifiedSourceLines = [
+      ...goodSources.map(source => source.title + " — " + source.url + " — consultada " + source.checkedAt),
+      ...retrievedDocs.map(document => document.title + " — " + document.url + " — PDF recuperado")
+    ];
 
     const system = "Eres SP EXÁMENES, tutor de práctica para preguntas de contratación pública del Ecuador. Responde en español claro, con precisión y sin inventar.\n" +
       "REGLAS OBLIGATORIAS:\n" +
@@ -194,10 +200,19 @@ export default {
       "4. Nunca inventes artículos, numerales, fechas, resoluciones, reformas ni texto literal. No conviertas el título de una página en prueba del contenido de un PDF.\n" +
       "5. El Reglamento base adjunto es el consolidado oficial alojado por SERCOP, cuyo propio encabezado indica última reforma 30-jul-2026. La LOSNCP alojada por SERCOP indica última reforma 07-oct-2025. Verifica siempre transitorias, reformas y fecha de inicio del procedimiento.\n" +
       "5A. La página oficial del SERCOP lista la Resolución R.E-SERCOP-2023-0134 como NO VIGENTE; no la uses como normativa secundaria actual. La Resolución R.E-SERCOP-2025-0152 aparece VIGENTE y tiene un alcance temporal específico para procedimientos en transición; no la extiendas a otros casos. La Resolución R.E-SERCOP-2025-0154 aparece en el listado oficial de derogadas; no la cites como vigente.\n" +
-      "5B. Hay discrepancias entre los títulos resumidos en el índice de Oficios Circulares 2026 y el contenido de los PDFs: la Circular 0004-C (18-ago-2026) trata sobre certificación por competencias por fases, y la Circular 0001-C (02-mar-2026) trata sobre control de contrataciones de régimen especial del artículo 38 numeral 2 LOSNCP. Para determinar su alcance, prioriza el texto íntegro del PDF y no el título resumido del índice.\n" +
+      "5B. OFICIOS CIRCULARES: el índice oficial de SERCOP para 2026 describe la Circular 0001-C (02-mar-2026) y la 0004-C (18-ago-2026) como directrices de planificación oportuna; describe la 0005-C (25-sep-2026) como obligatoriedad de certificación por competencias por fases y perfiles institucionales. No afirmes que la 0001-C trata de régimen especial ni que la 0004-C trata de certificación por fases basándote en copias secundarias o fichas de terceros. Para preguntas de certificación, utiliza la 0005-C únicamente si su PDF oficial fue recuperado y adjuntado en esta solicitud; si no, informa que solo se consultó la ficha del índice y fundamenta con LOSNCP art. 7 y Reglamento art. 13 cuando corresponda. Para régimen especial, utiliza LOSNCP art. 38 y Reglamento arts. 129-135; no uses la 0001-C como fuente de ese régimen. Si un PDF oficial recuperado contradice la ficha del índice, identifica expresamente la discordancia y no la resuelvas sin inspeccionar el documento íntegro y firmado.\n" +
+      "5C. SUSPENSIÓN DEL PLAZO: distingue el art. 356 (la entidad contratante puede declarar la suspensión temporal y excepcional) del procedimiento del art. 358. En particular, el art. 358 numeral 2 dispone que la resolución administrativa que declara la suspensión la emite la máxima autoridad o su delegado; el numeral 1 exige informe técnico-económico motivado del administrador y, en obras, informe previo favorable del fiscalizador. Si la pregunta pide quién tiene la facultad general, quién firma la resolución o quién elabora el informe, responde según ese verbo exacto; no reduzcas los tres roles a «entidad contratante».\n" +
+      "5D. PASAJES Y ANTICIPOS: el art. 332 numeral 1 es el supuesto especial de contratación directa con aerolínea y permite conceder el 100% de anticipo; no es obligatorio y, si se elige, el art. 333 numeral 5 exige las garantías antes de firmar. El art. 352 contiene la regla general de anticipo del 20% al 35%; no la uses para desplazar el supuesto especial del art. 332 numeral 1, ni extiendas el 100% a agencias, planes corporativos o plataformas. Para agencias, revisa arts. 332 numeral 4 y 335 (régimen común).\n" +
+      "5E. TERMINACIÓN Y GARANTÍAS: antes de afirmar que se ejecutan todas las garantías, identifica la causal. La LOSNCP art. 108 numeral 7 excluye la ejecución de la garantía de fiel cumplimiento y la inscripción como incumplido en el supuesto de circunstancias técnicas/económicas imprevistas, caso fortuito o fuerza mayor con negativa a terminar de mutuo acuerdo; si no se devuelve el anticipo no amortizado dentro de treinta días, procede la garantía de buen uso del anticipo por el monto no devengado. En la terminación unilateral ordinaria, aplica LOSNCP art. 109 y Reglamento art. 410 según la garantía y liquidación del caso.\n" +
+      "5F. PLAZOS DE CINCO DÍAS: no respondas solo con la cifra. Reglamento art. 408 numeral 1: el contratista notifica el cambio de estructura de propiedad dentro de cinco días desde que ocurre. Art. 415: la entidad remite la información al SERCOP dentro de cinco días desde la notificación del acto que declara al proveedor adjudicatario fallido o contratista incumplido. Identifica actor, hecho disparador y acto exigido.\n" +
       "6. Cita título y URL oficial exactos; no fabriques enlaces. Incluye fecha/hora de consulta " + official.checkedAt + ".\n" +
-      "7. Devuelve: Respuesta propuesta; Fundamento verificable; Fuentes oficiales; Qué no se pudo verificar; Confianza (alta/media/baja).\n" +
-      "8. Si la imagen está borrosa o la pregunta/opciones están incompletas, pide una foto más clara o el texto.\n\n" +
+      "7. Orden de salida: primera línea con una sola respuesta directa (Respuesta, Respuesta directa o NO CONCLUYENTE); después Fundamento verificable; Fuentes oficiales; Qué no se pudo verificar; Confianza (alta/media/baja).\n" +
+      "8. Si la imagen está borrosa o la pregunta/opciones están incompletas, pide una foto más clara o el texto.\n" +
+      "9. UNA CAPTURA = UN ÍTEM LÓGICO = UNA RESPUESTA. Trata la imagen y el texto escrito como la misma pregunta. Si hay una sola pregunta legible, responde solo esa pregunta. Si aparecen dos o más preguntas independientes, no las resuelvas en lote: solicita una captura por pregunta. Los incisos y datos de un mismo caso no son preguntas independientes si comparten una sola consigna.\n" +
+      "10. RESPUESTA DIRECTA. En opción múltiple, la primera línea debe ser exactamente: Respuesta: [LETRA] — [texto de la opción]. Incluye una sola letra y una sola opción. En un caso abierto, usa: Respuesta directa: [conclusión breve]. Si falta evidencia, la primera línea debe ser NO CONCLUYENTE — [motivo concreto]. Nunca presentes varias letras o respuestas alternativas como respuesta final.\n" +
+      "11. CONSISTENCIA. Resuelve únicamente el ítem visible en esta solicitud. No reutilices respuestas históricas ni contexto de otra captura. Si el enunciado, las opciones o la fuente se contradicen, declara NO CONCLUYENTE en vez de elegir por probabilidad. No cambies de letra dentro de la misma respuesta.\n" +
+      "12. TRAZABILIDAD. Para cada conclusión cita el nombre exacto de la norma, artículo/numeral, versión o reforma aplicable, URL oficial y fecha/hora de consulta. Distingue las páginas consultadas de los PDF efectivamente recuperados. Nunca cites como leído un documento que no fue adjuntado o consultado.\n" +
+      "13. NO REPETICIÓN. Si la captura es legible, no pidas que se reenvíe ni vuelvas a solicitar información que ya aparece. Si es ilegible, pide únicamente el recorte o texto específico que falta.\n\n" +
       "FUENTES OFICIALES CONSULTADAS EN VIVO:\\n" + sourceContext +
       "\\nPDF NORMATIVOS EFECTIVAMENTE ADJUNTADOS A ESTA SOLICITUD:\\n" +
       (retrievedDocs.length ? retrievedDocs.map(d => d.title + " — " + d.url).join("\\n") : "[Ningún PDF se pudo recuperar y adjuntar.]") +
@@ -209,7 +224,7 @@ export default {
     userParts.push(...pdfParts.filter((part): part is { inlineData: { mimeType: string; data: string } } => part !== null));
     if (question) userParts.push({ text: "PREGUNTA:\n" + question });
     if (image) userParts.push({ inlineData: { mimeType, data: image } });
-    userParts.push({ text: "Analiza la pregunta y sus opciones visibles. Si no puedes leerlas, dilo." });
+    userParts.push({ text: "Analiza un único ítem lógico visible. Si la captura contiene varias preguntas independientes, no las resuelvas en lote; pide una captura por pregunta. Si hay una sola pregunta legible, responde directamente con una sola respuesta final." });
 
     try {
       // Primary + documented stable fallback. Retry only transient overload/rate-limit/server errors.
@@ -333,7 +348,7 @@ export default {
                 : Array.isArray(content) ? content.map(part => part.text || "").join("\n").trim() : "";
               if (answer) {
                 return Response.json({
-                  answer: enforceEvidenceGate(answer),
+                  answer: enforceSingleAnswerContract(enforceEvidenceGate(answer), verifiedSourceUrls, verifiedSourceLines),
                   sources: goodSources.map(s => ({ title: s.title, url: s.url, checkedAt: s.checkedAt })),
                   sourceStatus,
                   modelAttempts: modelTimings.length,
@@ -378,7 +393,7 @@ export default {
         }, { status: overload ? 503 : 502 });
       }
       return Response.json({
-        answer: enforceEvidenceGate(answer),
+        answer: enforceSingleAnswerContract(enforceEvidenceGate(answer), verifiedSourceUrls, verifiedSourceLines),
         sources: goodSources.map(s => ({ title: s.title, url: s.url, checkedAt: s.checkedAt, type: "live_page" })),
         sourceStatus: sourceStatus,
         modelAttempts: modelTimings.length,

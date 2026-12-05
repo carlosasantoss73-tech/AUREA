@@ -77,8 +77,21 @@ send.addEventListener('click',async()=>{
     finally{clearTimeout(timeout);}
     if(!res.ok)throw new Error(data.error||'El servidor respondió HTTP '+res.status+'.');
     renderAnswer(data.answer||'No se recibió una respuesta verificable.');sources.replaceChildren();
-    for(const s of (data.sources||[])){const a=document.createElement('a');a.href=s.url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=s.title+' · consultada '+s.checkedAt;sources.appendChild(a);}
-    panel.hidden=false;status.textContent=(data.sourceStatus==='partial'?'Atención: algunas fuentes oficiales no estuvieron disponibles. ':'Consulta terminada. ')+(data.latencyMs?'Tiempo del servidor: '+(data.latencyMs/1000).toFixed(1)+' s. ':'Tiempo total: '+((Date.now()-started)/1000).toFixed(1)+' s. ')+'Verifica siempre la fuente oficial citada.';
+    const visibleSources=[
+      ...(data.sources||[]).map(s=>({...s,sourceKind:'Página oficial'})),
+      ...(data.pdfSources||[]).map(s=>({...s,sourceKind:'PDF normativo'}))
+    ];
+    const seenSourceUrls=new Set();
+    for(const s of visibleSources){
+      if(!s.url||seenSourceUrls.has(s.url))continue;
+      seenSourceUrls.add(s.url);
+      const a=document.createElement('a');a.href=s.url;a.target='_blank';a.rel='noopener noreferrer';
+      a.textContent=s.sourceKind+' · '+s.title+' · consultada '+s.checkedAt;sources.appendChild(a);
+    }
+    for(const missing of (data.unavailablePdfs||[])){
+      const p=document.createElement('p');p.textContent='PDF no consultado: '+missing.title+'. No se debe citar como fuente leída.';sources.appendChild(p);
+    }
+    panel.hidden=false;status.textContent=(data.sourceStatus==='partial'?'Atención: algunas fuentes oficiales o PDF no estuvieron disponibles. Revisa la lista de documentos no consultados. ':'Consulta terminada. ')+(data.latencyMs?'Tiempo del servidor: '+(data.latencyMs/1000).toFixed(1)+' s. ':'Tiempo total: '+((Date.now()-started)/1000).toFixed(1)+' s. ')+'Verifica siempre la fuente oficial citada.';
   }catch(e){status.textContent=e instanceof Error&&e.name==='AbortError'?'La consulta superó 95 segundos. El servidor puede seguir procesándola; intenta de nuevo más tarde.':'No se pudo completar: '+(e instanceof Error?e.message:'error desconocido');}
   finally{send.disabled=false;}
 });
