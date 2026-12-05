@@ -375,3 +375,63 @@ El Worker consulta en vivo las páginas índice de LOSNCP, Reglamento, resolucio
 - No se recuperaron las capturas originales en esta revisión. No se modificó producción ni se fusionó el PR.
 - Se confirma que la fecha del 05-dic-2026 figura en el calendario oficial de exámenes SERCOP; comprobar inscripción individual en el portal antes de la jornada.
 
+
+
+
+## Addendum de auditoría — 2026-12-05
+
+### H21 — Nueva resolución oficial SERCOP-SERCOP-2026-0546-R (05-nov-2026): delegación con impacto en régimen especial interadministrativo
+
+Se recuperó y leyó el PDF oficial íntegro de 11 páginas:
+https://portal.compraspublicas.gob.ec/sercop/wp-content/uploads/2026/11/SERCOP-SERCOP-2026-0546-R.pdf
+
+La resolución delega a la Subdirección General, entre otras atribuciones:
+- Suscribir la resolución administrativa que resulte del procedimiento de régimen sancionatorio (art. 1.1).
+- Aprobar metodología para verificar la declaración de productor nacional (art. 1.4).
+- Autorizar subcontratación en procedimientos de régimen especial del numeral 6 del art. 38 LOSNCP (art. 1.6).
+- Presidir los comités interinstitucionales de subasta inversa corporativa de fármacos/bienes estratégicos de salud y de alimentación escolar (art. 1.7 y 1.8).
+
+La resolución entra en vigencia desde su suscripción (disposición final primera), 05-nov-2026. Deroga expresamente la resolución SERCOP-SERCOP-2025-0514-R y el art. 4 de la resolución 2026-0443-R; ratifica la 2025-0511-R y la 2026-0443-R en lo que no se oponga.
+
+**Impacto sobre B1-P04:** la regla sustantiva del art. 38 numeral 6 LOSNCP prohíbe subcontratar a privados la totalidad o mayor parte del contrato; permite actividades complementarias no esenciales hasta 30%, debidamente justificadas y autorizadas por SERCOP. Desde 05-nov-2026, la atribución de autorizar esos casos está delegada específicamente a la Subdirección General por resolución 0546-R, art. 1.6. Esto no convierte toda subcontratación en permitida ni reemplaza el límite y requisitos legales. La respuesta histórica A y el resumen “intermediación” siguen sin poder validarse sin el enunciado/opciones.
+
+**Impacto de control:** preguntas sobre quién suscribe resoluciones sancionatorias, quién aprueba la metodología de productor nacional, quién autoriza la subcontratación interadministrativa o quién preside esos comités deben consultar la delegación vigente y su fecha; no responder únicamente desde el texto general de la LOSNCP/Reglamento.
+
+Fuente primaria: PDF oficial citado arriba, especialmente páginas 6–9 (arts. 1.1, 1.4, 1.6–1.8 y disposiciones generales/finales).
+
+### H22 — Calendario del 05-dic-2026: dato de inscripción malformado, fecha de examen sí visible
+
+La página oficial de horarios muestra la jornada del 05-dic-2026, pero el texto extraído para el intervalo de inscripción aparece corrupto (“Del 28 de noviembre al 6 de 1 de diciembre”). La fila siguiente muestra inscripción del 05 al 08 de diciembre y examen el 12-dic-2026. Por tanto:
+- Se confirma que la fecha de examen del 05-dic está publicada.
+- No se puede determinar con seguridad el intervalo de inscripción de esa jornada a partir de la fila malformada.
+- La inscripción individual debe comprobarse en el portal oficial; no deducir el cierre ni asumir que sigue abierta.
+
+Fuente oficial: https://portal.compraspublicas.gob.ec/sercop/horarios-examen-de-certificacion/ y https://certificaciones.compraspublicas.gob.ec/
+
+### H23 — Estado de la matriz y de las 30 preguntas
+
+Se mantiene la estructura histórica de 25 preguntas de selección múltiple y cinco casos prácticos. No se recuperaron en esta ejecución los enunciados, opciones ni capturas literales. En consecuencia:
+- 30/30 están inventariadas históricamente.
+- 0/30 pueden certificarse plenamente a nivel de enunciado, opciones y letra.
+- Los cotejos parciales de P02, P04, P06, P07, P09, P10, P11, P12, P13, P14, P15 y P25 son reglas jurídicas condicionadas al supuesto; no validan automáticamente la letra histórica.
+- B1-P04 recibe ahora una nota temporal adicional: autorización de subcontratación interadministrativa del art. 38.6 delegada a Subdirección General desde 05-nov-2026 por resolución 0546-R.
+
+### H24 — Estado técnico real al 05-dic-2026
+
+Se consultó PR #255 en GitHub:
+- Estado: open; draft=true; merged=false; mergeable=true.
+- Base: main, SHA a3c060ed758a94e3dfc43fab12d97e9e67cb6f60.
+- Head: docs/sp-examenes-audit-protocol-2026-11-29, SHA be8ea65d6ffc5f3ede9f729ea213f9357324e0354.
+- El contenido del PR conserva los límites: no hay prueba real POST contra Worker desplegado, no hay aceptación con capturas reales y el control visual de varias preguntas por imagen no es determinista.
+- Los checks SUCCESS citados en el PR son del head/commit anterior documentado, no una prueba nueva de esta actualización documental ni una prueba funcional de producción.
+
+No se fusionó el PR, no se desplegó producción y no se modificaron secretos.
+
+### Prioridad para la jornada del 05-dic-2026
+
+1. Confirmar la inscripción individual en el portal oficial y revisar instrucciones de acceso.
+2. En estudio previo, priorizar B1-P14 (causal y tipo de garantía), P15 (actor/hecho disparador del plazo), P13 (8/15/35% según supuesto), P25 (liquidación frente a pago efectivo) y P04 (intermediación/subcontratación, incluido régimen interadministrativo y delegación 0546-R).
+3. En el simulacro de práctica, una pregunta por captura. Exigir una opción única, artículo exacto, norma vigente al supuesto temporal y URL primaria recuperada.
+4. Si la imagen contiene varias preguntas, es ilegible o no se recupera la norma aplicable, no inferir: solicitar separación/legibilidad o responder NO CONCLUYENTE.
+
+**Conclusión:** se incorporó una fuente primaria nueva con efectos concretos en competencias de autorización y sanción. La auditoría de letras sigue abierta por falta de capturas originales. CI no equivale a prueba funcional; PR #255 permanece en borrador y el piloto no debe presentarse como operativo ni como garantía de aprobación.
