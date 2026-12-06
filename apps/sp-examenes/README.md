@@ -68,3 +68,13 @@ Estas páginas son un punto de entrada, no sustituyen revisar el texto de la nor
 - `sourceStatus` solo devuelve `complete` si todas las páginas oficiales seleccionadas y todos los PDF seleccionados se recuperaron correctamente; de lo contrario devuelve `partial`.
 - Esta actualización no constituye una base legal exhaustiva ni una certificación jurídica. El índice oficial es una guía de estado; para cada pregunta se debe leer la norma primaria y verificar reformas, transitorias, ámbito temporal y publicación en Registro Oficial.
 - Pendiente: CI en PR, prueba real POST contra el Worker desplegado, comparación de una pregunta con su norma exacta, prueba de fallo seguro y medición de latencia. No desplegar ni declarar el runtime actualizado antes de esas verificaciones.
+
+
+## Política obligatoria de fuentes — actualización 2026-12-06
+
+- El requisito operativo es usar exclusivamente el corpus institucional aprobado y recuperado mediante el Bibliotecario/Knowledge OS en modo de solo lectura.
+- Las búsquedas web, las páginas externas y el conocimiento general del modelo no pueden reemplazar documentos ausentes ni fundamentar una respuesta del producto.
+- En `main` no está demostrada la conexión del Worker de SP EXÁMENES al Bibliotecario. La arquitectura anterior de consulta web no cumple el requisito institucional.
+- La rama `fix/sp-examenes-institutional-only-gate` incorpora una contención temporal: bloquea `POST /api/answer` con HTTP 503 y `NO CONCLUYENTE` antes de cualquier recuperación o inferencia. No se despliega ni se fusiona automáticamente.
+- No retirar la contención hasta demostrar el adaptador institucional, trazabilidad de documento/versión/página/hash, ausencia de fallback externo y pruebas con preguntas reales.
+- El inventario de 30 capturas recuperadas está en `test-data/captured-exam-question-inventory-2026-12-06.json`. Las claves permanecen sin validar; la fase del examen no se infiere de las capturas.
