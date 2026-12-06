@@ -1,0 +1,913 @@
+{
+  "schemaVersion": "1.0.0",
+  "createdAt": "2026-12-06",
+  "title": "Captured exam question inventory — blocks B1 and B2",
+  "phase": "NOT_CONFIRMED_FROM_CAPTURE_METADATA",
+  "evidencePolicy": "Transcribed from user-provided screenshots in the conversation. This fixture records the visible question text and options only; it does not assert legal correctness or a correct answer.",
+  "verificationStatus": "NOT_LEGALLY_VERIFIED",
+  "questions": [
+    {
+      "id": "B1-P01",
+      "stem": "Una entidad contratante requiere contratar una consultoría para lo cual cuenta con un presupuesto referencial de USD 15.000,00. ¿Qué procedimiento debe aplicar de forma obligatoria?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ínfima Cuantía"
+        },
+        {
+          "key": "B",
+          "text": "Concurso Público"
+        },
+        {
+          "key": "C",
+          "text": "Subasta Inversa Electrónica"
+        },
+        {
+          "key": "D",
+          "text": "Licitación"
+        }
+      ],
+      "captureFileIds": [
+        "file_00000000a4588212ae314bcd2eac2ab6",
+        "file_00000000cd588212bdd07a2606c68e24",
+        "file_00000000c46c821293f4c0944ab1f59e"
+      ],
+      "transcriptionStatus": "TRANSCRIBED_FROM_VISIBLE_CAPTURE",
+      "answerKey": null,
+      "answerStatus": "NOT_VERIFIED",
+      "legalBasis": [],
+      "reviewerNotes": []
+    },
+    {
+      "id": "B1-P02",
+      "stem": "En un procedimiento de subasta inversa electrónica solo una oferta cumplió con los requisitos establecidos en los pliegos. ¿Qué procede en lugar de la puja?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Adjudicar"
+        },
+        {
+          "key": "B",
+          "text": "Negociar"
+        },
+        {
+          "key": "C",
+          "text": "Declarar desierto"
+        },
+        {
+          "key": "D",
+          "text": "Reprogramar"
+        }
+      ],
+      "captureFileIds": [
+        "file_0000000098708212afb86f2371926ca7"
+      ],
+      "transcriptionStatus": "TRANSCRIBED_FROM_VISIBLE_CAPTURE",
+      "answerKey": null,
+      "answerStatus": "NOT_VERIFIED",
+      "legalBasis": [],
+      "reviewerNotes": []
+    },
+    {
+      "id": "B1-P03",
+      "stem": "La contratación por ínfima cuantía requiere un aviso público en la herramienta informática habilitada por el SERCOP para recibir las proformas de los proveedores interesados. ¿Cómo se denomina esta herramienta?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Necesidades de Contratación y Recepción de Proformas"
+        },
+        {
+          "key": "B",
+          "text": "Repositorio de Catálogo Electrónico de la Contratación"
+        },
+        {
+          "key": "C",
+          "text": "Avisos Generales de Contratación Pública"
+        },
+        {
+          "key": "D",
+          "text": "Adquisiciones en contrataciones de ínfima cuantía"
+        }
+      ],
+      "captureFileIds": [
+        "file_00000000418c8212beb6ce74331b2786"
+      ],
+      "transcriptionStatus": "TRANSCRIBED_FROM_VISIBLE_CAPTURE",
+      "answerKey": null,
+      "answerStatus": "NOT_VERIFIED",
+      "legalBasis": [],
+      "reviewerNotes": []
+    },
+    {
+      "id": "B1-P04",
+      "stem": "El Registro Único de Proveedores incorpora información que permite clasificar a quienes participan en los procedimientos de contratación pública. ¿Con qué finalidad se incorpora esta información?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Establecer el régimen jurídico aplicable a la contratación que se convoque"
+        },
+        {
+          "key": "B",
+          "text": "Identificar con claridad el segmento al que pertenece el proveedor"
+        },
+        {
+          "key": "C",
+          "text": "Determinar el procedimiento de contratación en el que participará el proveedor"
+        },
+        {
+          "key": "D",
+          "text": "Definir las obligaciones tributarias derivadas de la contratación pública"
+        }
+      ],
+      "captureFileIds": [
+        "file_00000000c4c48212b6a89ef6a223c05c",
+        "file_000000009a4c8212804ccab12619863c"
+      ],
+      "transcriptionStatus": "TRANSCRIBED_FROM_VISIBLE_CAPTURE",
+      "answerKey": null,
+      "answerStatus": "NOT_VERIFIED",
+      "legalBasis": [],
+      "reviewerNotes": []
+    },
+    {
+      "id": "B1-P05",
+      "stem": "En las contrataciones de obras por ínfima cuantía cuyo presupuesto referencial sea igual o inferior a los USD 10.000 en el año, se preferirá la contratación con ciertos proveedores, excepto:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Proveedores locales"
+        },
+        {
+          "key": "B",
+          "text": "Artesanos"
+        },
+        {
+          "key": "C",
+          "text": "Proveedores micros y pequeñas empresas"
+        },
+        {
+          "key": "D",
+          "text": "Personas naturales dedicadas a la construcción"
+        }
+      ],
+      "captureFileIds": [
+        "file_00000000f2b48212aebab1cb265a299e"
+      ],
+      "transcriptionStatus": "TRANSCRIBED_FROM_VISIBLE_CAPTURE",
+      "answerKey": null,
+      "answerStatus": "NOT_VERIFIED",
+      "legalBasis": [],
+      "reviewerNotes": []
+    },
+    {
+      "id": "B1-P06",
+      "stem": "Durante la ejecución de un contrato el contratista requiere prorrogar el plazo contractual. ¿A quién debe ser dirigida la solicitud?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Fiscalizador"
+        },
+        {
+          "key": "B",
+          "text": "Administrador de Contrato"
+        },
+        {
+          "key": "C",
+          "text": "Jefe de Contratación"
+        },
+        {
+          "key": "D",
+          "text": "Máxima Autoridad"
+        }
+      ],
+      "captureFileIds": [
+        "file_000000000df48212b1d4665e2bca3c19"
+      ],
+      "transcriptionStatus": "TRANSCRIBED_FROM_VISIBLE_CAPTURE",
+      "answerKey": null,
+      "answerStatus": "NOT_VERIFIED",
+      "legalBasis": [],
+      "reviewerNotes": []
+    },
+    {
+      "id": "B1-P07",
+      "stem": "Una entidad contratante requiere suscribir una adenda modificatoria por dificultades en la ejecución contractual debidamente demostradas. ¿Qué está prohibido modificar en dicho instrumento?",
+      "options": [
+        {
+          "key": "A",
+          "text": "El objeto y alcance de la contratación"
+        },
+        {
+          "key": "B",
+          "text": "Las condiciones operativas de ejecución"
+        },
+        {
+          "key": "C",
+          "text": "Los datos de identificación de las partes"
+        },
+        {
+          "key": "D",
+          "text": "Las cláusulas de comunicación"
+        }
+      ],
+      "captureFileIds": [
+        "file_000000006bdc8212b0a20547514f5787"
+      ],
+      "transcriptionStatus": "TRANSCRIBED_FROM_VISIBLE_CAPTURE",
+      "answerKey": null,
+      "answerStatus": "NOT_VERIFIED",
+      "legalBasis": [],
+      "reviewerNotes": []
+    },
+    {
+      "id": "B1-P08",
+      "stem": "Una entidad contratante descalifica la oferta de menor precio porque otra oferta garantiza la optimización de los recursos públicos y la mejor relación entre calidad, costo y resultados. ¿Qué criterio sustenta esta decisión?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Valor por Dinero"
+        },
+        {
+          "key": "B",
+          "text": "Preferencia Nacional"
+        },
+        {
+          "key": "C",
+          "text": "Participación Local"
+        },
+        {
+          "key": "D",
+          "text": "Vigencia Tecnológica"
+        }
+      ],
+      "captureFileIds": [
+        "file_00000000cdf48212acdbdcecedde9ad2"
+      ],
+      "transcriptionStatus": "TRANSCRIBED_FROM_VISIBLE_CAPTURE",
+      "answerKey": null,
+      "answerStatus": "NOT_VERIFIED",
+      "legalBasis": [],
+      "reviewerNotes": []
+    },
+    {
+      "id": "B1-P09",
+      "stem": "En un procedimiento de licitación de obras, la entidad contratante aprobará el estudio de desagregación tecnológica. ¿Qué monto mínimo del presupuesto referencial vuelve obligatorio este estudio?",
+      "options": [
+        {
+          "key": "A",
+          "text": "USD 2.000.000"
+        },
+        {
+          "key": "B",
+          "text": "USD 1.000.000"
+        },
+        {
+          "key": "C",
+          "text": "USD 5.000.000"
+        },
+        {
+          "key": "D",
+          "text": "USD 500.000"
+        }
+      ],
+      "captureFileIds": [
+        "file_00000000a7048212b9a665e6af69117c"
+      ],
+      "transcriptionStatus": "TRANSCRIBED_FROM_VISIBLE_CAPTURE",
+      "answerKey": null,
+      "answerStatus": "NOT_VERIFIED",
+      "legalBasis": [],
+      "reviewerNotes": []
+    },
+    {
+      "id": "B1-P10",
+      "stem": "La LOSNCP contempla que en un contrato público pueden surgir situaciones técnicas, económicas o de otra naturaleza que hagan conveniente dar por terminado el contrato sin conflicto entre las partes. ¿Qué procedimiento se aplica en este caso?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Declaración de desierto el procedimiento"
+        },
+        {
+          "key": "B",
+          "text": "Suspensión del procedimiento"
+        },
+        {
+          "key": "C",
+          "text": "Terminación por mutuo acuerdo"
+        },
+        {
+          "key": "D",
+          "text": "Centro de Mediación y Arbitraje"
+        }
+      ],
+      "captureFileIds": [
+        "file_0000000027bc8212b1ca7abc5eb855ee"
+      ],
+      "transcriptionStatus": "TRANSCRIBED_FROM_VISIBLE_CAPTURE",
+      "answerKey": null,
+      "answerStatus": "NOT_VERIFIED",
+      "legalBasis": [],
+      "reviewerNotes": []
+    },
+    {
+      "id": "B1-P11",
+      "stem": "El Subsistema Nacional de Control está integrado por instituciones que ejercen control gubernamental en contratación pública. Las siguientes conforman este subsistema, excepto:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ministerio de Economía y Finanzas"
+        },
+        {
+          "key": "B",
+          "text": "Fiscalía General del Estado"
+        },
+        {
+          "key": "C",
+          "text": "Procuraduría General del Estado"
+        },
+        {
+          "key": "D",
+          "text": "Contraloría General del Estado"
+        }
+      ],
+      "captureFileIds": [
+        "file_00000000f35c82128d2ee0391c601198"
+      ],
+      "transcriptionStatus": "TRANSCRIBED_FROM_VISIBLE_CAPTURE",
+      "answerKey": null,
+      "answerStatus": "NOT_VERIFIED",
+      "legalBasis": [],
+      "reviewerNotes": []
+    },
+    {
+      "id": "B1-P12",
+      "stem": "En un procedimiento de consultoría, la entidad contratante evalúa las ofertas para establecer el mejor costo. ¿Qué criterios lo determinan?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Precio y calidad"
+        },
+        {
+          "key": "B",
+          "text": "Calidad y costo"
+        },
+        {
+          "key": "C",
+          "text": "Experiencia y requisitos"
+        },
+        {
+          "key": "D",
+          "text": "Requisitos y costo"
+        }
+      ],
+      "captureFileIds": [
+        "file_00000000055c82129bd18117d5fb1608"
+      ],
+      "transcriptionStatus": "TRANSCRIBED_FROM_VISIBLE_CAPTURE",
+      "answerKey": null,
+      "answerStatus": "NOT_VERIFIED",
+      "legalBasis": [],
+      "reviewerNotes": []
+    },
+    {
+      "id": "B1-P13",
+      "stem": "Un consultor individual extranjero celebra un contrato de consultoría de cinco meses. ¿Qué requisito deberá cumplir el título profesional?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Reconocimiento ante el Ministerio de Educación"
+        },
+        {
+          "key": "B",
+          "text": "Emisión por una institución de educación superior extranjera"
+        },
+        {
+          "key": "C",
+          "text": "Homologación previa en el Ecuador"
+        },
+        {
+          "key": "D",
+          "text": "Validación en el Ministerio de Relaciones Exteriores"
+        }
+      ],
+      "captureFileIds": [
+        "file_00000000bc788212aaac4761fe8a66cf"
+      ],
+      "transcriptionStatus": "TRANSCRIBED_FROM_VISIBLE_CAPTURE",
+      "answerKey": null,
+      "answerStatus": "NOT_VERIFIED",
+      "legalBasis": [],
+      "reviewerNotes": []
+    },
+    {
+      "id": "B1-P14",
+      "stem": "El fiscalizador cumple un rol importante en la ejecución de una obra. ¿Cuál de las siguientes opciones es parte de sus funciones y responsabilidades?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Generación de las necesidades de contratación"
+        },
+        {
+          "key": "B",
+          "text": "Aprobación de planillas de avance y reajustes de precios"
+        },
+        {
+          "key": "C",
+          "text": "Suscripción de actas de entrega recepción"
+        },
+        {
+          "key": "D",
+          "text": "Notificación de multas al contratista"
+        }
+      ],
+      "captureFileIds": [
+        "file_0000000060108212b283e422c5d9c30c"
+      ],
+      "transcriptionStatus": "TRANSCRIBED_FROM_VISIBLE_CAPTURE",
+      "answerKey": null,
+      "answerStatus": "NOT_VERIFIED",
+      "legalBasis": [],
+      "reviewerNotes": []
+    },
+    {
+      "id": "B1-P15",
+      "stem": "El administrador de contrato de un proceso se encuentra revisando el expediente debido a que durante la ejecución del contrato surgen discrepancias con el contratista. Verifica que, en el contrato, las partes no pactaron una cláusula compromisoria ni acordaron una solución arbitral. ¿Qué órgano jurisdiccional será el encargado de resolver estas controversias?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Juntas de Resolución de Disputas"
+        },
+        {
+          "key": "B",
+          "text": "Tribunales Distritales de lo Contencioso Administrativo"
+        },
+        {
+          "key": "C",
+          "text": "Corte Constitucional del Ecuador"
+        },
+        {
+          "key": "D",
+          "text": "Corte Provincial de Justicia Penal"
+        }
+      ],
+      "captureFileIds": [
+        "file_000000009a7c8212b1360c3f25077035"
+      ],
+      "transcriptionStatus": "TRANSCRIBED_FROM_VISIBLE_CAPTURE",
+      "answerKey": null,
+      "answerStatus": "NOT_VERIFIED",
+      "legalBasis": [],
+      "reviewerNotes": []
+    },
+    {
+      "id": "B1-P16",
+      "stem": "Una causa de fuerza mayor impide ejecutar parcialmente un contrato y las partes deciden extinguir las obligaciones. ¿Qué figura corresponde aplicar?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Terminación por mutuo acuerdo"
+        },
+        {
+          "key": "B",
+          "text": "Suspensión temporal de la ejecución"
+        },
+        {
+          "key": "C",
+          "text": "Terminación unilateral del contrato"
+        },
+        {
+          "key": "D",
+          "text": "Declaratoria de caso fortuito"
+        }
+      ],
+      "captureFileIds": [
+        "file_0000000014ac8212bd41445676de37b8"
+      ],
+      "transcriptionStatus": "TRANSCRIBED_FROM_VISIBLE_CAPTURE",
+      "answerKey": null,
+      "answerStatus": "NOT_VERIFIED",
+      "legalBasis": [],
+      "reviewerNotes": []
+    },
+    {
+      "id": "B1-P17",
+      "stem": "El Registro Único de Proveedores habilita a las personas para participar en los procedimientos de contratación pública. ¿Qué entidad tiene a su cargo la administración de este registro?",
+      "options": [
+        {
+          "key": "A",
+          "text": "La Contraloría General del Estado"
+        },
+        {
+          "key": "B",
+          "text": "El Ministerio de Economía y Finanzas"
+        },
+        {
+          "key": "C",
+          "text": "El Servicio Nacional de Contratación Pública"
+        },
+        {
+          "key": "D",
+          "text": "La Procuraduría General del Estado"
+        }
+      ],
+      "captureFileIds": [
+        "file_0000000075088212a53ccb37e1c88340"
+      ],
+      "transcriptionStatus": "TRANSCRIBED_FROM_VISIBLE_CAPTURE",
+      "answerKey": null,
+      "answerStatus": "NOT_VERIFIED",
+      "legalBasis": [],
+      "reviewerNotes": []
+    },
+    {
+      "id": "B1-P18",
+      "stem": "Las entidades contratantes deberán describir en los pliegos de los contratos de Ingeniería Procura y Construcción ciertos aspectos. ¿Cuál de los siguientes corresponde a uno de ellos?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Garantías de recepción"
+        },
+        {
+          "key": "B",
+          "text": "Cronograma de pagos anticipados"
+        },
+        {
+          "key": "C",
+          "text": "Manual de mantenimiento operativo"
+        },
+        {
+          "key": "D",
+          "text": "Pruebas previo a la recepción provisional"
+        }
+      ],
+      "captureFileIds": [
+        "file_000000005b788212bfa6c3fb7b2f69f8"
+      ],
+      "transcriptionStatus": "TRANSCRIBED_FROM_VISIBLE_CAPTURE",
+      "answerKey": null,
+      "answerStatus": "NOT_VERIFIED",
+      "legalBasis": [],
+      "reviewerNotes": []
+    },
+    {
+      "id": "B1-P19",
+      "stem": "La apertura de ofertas constituye una etapa del procedimiento de contratación que se realiza una hora después del límite establecido para su recepción. ¿Bajo qué modalidad debe efectuarse esta etapa?",
+      "options": [
+        {
+          "key": "A",
+          "text": "En acto público"
+        },
+        {
+          "key": "B",
+          "text": "En reunión interna"
+        },
+        {
+          "key": "C",
+          "text": "En sesión reservada"
+        },
+        {
+          "key": "D",
+          "text": "En estudio administrativo"
+        }
+      ],
+      "captureFileIds": [
+        "file_0000000082fc8212a71cc4f7c64422af"
+      ],
+      "transcriptionStatus": "TRANSCRIBED_FROM_VISIBLE_CAPTURE",
+      "answerKey": null,
+      "answerStatus": "NOT_VERIFIED",
+      "legalBasis": [],
+      "reviewerNotes": []
+    },
+    {
+      "id": "B1-P20",
+      "stem": "Una entidad contratante, en un proceso de selección de consultoría, requiere determinar la naturaleza de los participantes. La normativa prevé las siguientes, excepto:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Consultores individuales"
+        },
+        {
+          "key": "B",
+          "text": "Sociedades de hecho"
+        },
+        {
+          "key": "C",
+          "text": "Firmas consultoras"
+        },
+        {
+          "key": "D",
+          "text": "Organismos facultados"
+        }
+      ],
+      "captureFileIds": [
+        "file_0000000019b0821292bc03b83eac7232"
+      ],
+      "transcriptionStatus": "TRANSCRIBED_FROM_VISIBLE_CAPTURE",
+      "answerKey": null,
+      "answerStatus": "NOT_VERIFIED",
+      "legalBasis": [],
+      "reviewerNotes": []
+    },
+    {
+      "id": "B1-P21",
+      "stem": "Una vez suscrita la terminación por mutuo acuerdo, la entidad podrá contratar las obligaciones pendientes con cualquier proveedor, excepto:",
+      "options": [
+        {
+          "key": "A",
+          "text": "El del contrato terminado"
+        },
+        {
+          "key": "B",
+          "text": "Uno autorizado por el SERCOP"
+        },
+        {
+          "key": "C",
+          "text": "El seleccionado por criterios técnicos"
+        },
+        {
+          "key": "D",
+          "text": "Uno habilitado en el RUP"
+        }
+      ],
+      "captureFileIds": [
+        "file_000000001b888212ba280b2706b6aaa1"
+      ],
+      "transcriptionStatus": "TRANSCRIBED_FROM_VISIBLE_CAPTURE",
+      "answerKey": null,
+      "answerStatus": "NOT_VERIFIED",
+      "legalBasis": [],
+      "reviewerNotes": []
+    },
+    {
+      "id": "B1-P22",
+      "stem": "La máxima autoridad de la entidad, así como los servidores y los funcionarios que hubieran intervenido en procedimientos de contratación incumplen las disposiciones de la LOSNCP. ¿Qué tipo de responsabilidad asumen?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Personal y penal"
+        },
+        {
+          "key": "B",
+          "text": "Personal"
+        },
+        {
+          "key": "C",
+          "text": "Solidaria"
+        },
+        {
+          "key": "D",
+          "text": "Personal y pecuniaria"
+        }
+      ],
+      "captureFileIds": [
+        "file_00000000e9008212a88d95f8e66703f1"
+      ],
+      "transcriptionStatus": "TRANSCRIBED_FROM_VISIBLE_CAPTURE",
+      "answerKey": null,
+      "answerStatus": "NOT_VERIFIED",
+      "legalBasis": [],
+      "reviewerNotes": []
+    },
+    {
+      "id": "B1-P23",
+      "stem": "Un oferente presenta su oferta para un servicio de consultoría mediante dos documentos separados. El primero contiene los aspectos técnicos y el segundo los económicos. ¿Qué criterio evalúa la información contenida en el primer documento?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Costo"
+        },
+        {
+          "key": "B",
+          "text": "Calidad"
+        },
+        {
+          "key": "C",
+          "text": "Eficiencia"
+        },
+        {
+          "key": "D",
+          "text": "Productividad"
+        }
+      ],
+      "captureFileIds": [
+        "file_00000000c924821297ddbf9bd67fa29c"
+      ],
+      "transcriptionStatus": "TRANSCRIBED_FROM_VISIBLE_CAPTURE",
+      "answerKey": null,
+      "answerStatus": "NOT_VERIFIED",
+      "legalBasis": [],
+      "reviewerNotes": []
+    },
+    {
+      "id": "B1-P24",
+      "stem": "Una entidad contratante conforma la comisión para la recepción técnica y definitiva de un proyecto de infraestructura vial. ¿Qué servidor público tiene estrictamente prohibido intervenir en la recepción de este proceso?",
+      "options": [
+        {
+          "key": "A",
+          "text": "El fiscalizador"
+        },
+        {
+          "key": "B",
+          "text": "El Director de Obras Públicas"
+        },
+        {
+          "key": "C",
+          "text": "El contratista adjudicado"
+        },
+        {
+          "key": "D",
+          "text": "El Administrador del Contrato"
+        }
+      ],
+      "captureFileIds": [
+        "file_0000000052648212bf4d7de8a848f6c2"
+      ],
+      "transcriptionStatus": "TRANSCRIBED_FROM_VISIBLE_CAPTURE",
+      "answerKey": null,
+      "answerStatus": "NOT_VERIFIED",
+      "legalBasis": [],
+      "reviewerNotes": []
+    },
+    {
+      "id": "B1-P25",
+      "stem": "La contratación pública organiza las actuaciones de quienes participan en los procedimientos previstos por la normativa vigente. ¿Quiénes forman parte de esa organización?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Las entidades y proveedores sujetos al ámbito de la Ley"
+        },
+        {
+          "key": "B",
+          "text": "Los servidores responsables de la gestión contractual"
+        },
+        {
+          "key": "C",
+          "text": "Las autoridades administrativas y financieras competentes"
+        },
+        {
+          "key": "D",
+          "text": "Los organismos de planificación y control institucional"
+        }
+      ],
+      "captureFileIds": [
+        "file_00000000f26082128a68e3a11de547d8"
+      ],
+      "transcriptionStatus": "TRANSCRIBED_FROM_VISIBLE_CAPTURE",
+      "answerKey": null,
+      "answerStatus": "NOT_VERIFIED",
+      "legalBasis": [],
+      "reviewerNotes": []
+    },
+    {
+      "id": "B2-P01",
+      "stem": "Una entidad contratante durante la ejecución de un contrato tiene una discrepancia con el contratista sobre la interpretación de una cláusula. ¿Qué mecanismo debe aplicar para resolverla de forma ágil?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Solución directa de controversias"
+        },
+        {
+          "key": "B",
+          "text": "Declaratoria de contratista incumplido"
+        },
+        {
+          "key": "C",
+          "text": "Terminación por mutuo acuerdo"
+        },
+        {
+          "key": "D",
+          "text": "Vía judicial ante el tribunal administrativo"
+        }
+      ],
+      "captureFileIds": [
+        "file_00000000481882129cdedb66dd5d770e"
+      ],
+      "transcriptionStatus": "TRANSCRIBED_FROM_VISIBLE_CAPTURE",
+      "answerKey": null,
+      "answerStatus": "NOT_VERIFIED",
+      "legalBasis": [],
+      "reviewerNotes": []
+    },
+    {
+      "id": "B2-P02",
+      "stem": "Una entidad contratante suscribió un contrato de obra por USD 850.000,00. Durante su ejecución, se detecta que en el contrato un rubro se digitó USD 58.000,00 en lugar de USD 85.000,00. Ambas partes reconocen que fue un error de digitación cometido de buena fe, que no altera el objeto del contrato, y acuerdan corregirlo. ¿Qué instrumento permite enmendar el error?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Un contrato complementario"
+        },
+        {
+          "key": "B",
+          "text": "Una orden de trabajo"
+        },
+        {
+          "key": "C",
+          "text": "Un contrato modificatorio"
+        },
+        {
+          "key": "D",
+          "text": "Una adenda modificatoria"
+        }
+      ],
+      "captureFileIds": [
+        "file_00000000e8488212b51221a75c73c872"
+      ],
+      "transcriptionStatus": "TRANSCRIBED_FROM_VISIBLE_CAPTURE",
+      "answerKey": null,
+      "answerStatus": "NOT_VERIFIED",
+      "legalBasis": [],
+      "reviewerNotes": []
+    },
+    {
+      "id": "B2-P03",
+      "stem": "Una entidad contratante se encuentra en la fase de calificación de ofertas para la contratación del servicio de consultoría. Al revisar la documentación de respaldo presentada por un oferente, la comisión técnica observa que el oferente únicamente colocó su firma electrónica en la última página de todo el archivo digital. ¿Cómo debe proceder la comisión técnica?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Solicitar convalidación de errores y firma de cada documento"
+        },
+        {
+          "key": "B",
+          "text": "Descalificar inmediatamente por falta de firmas en cada anexo"
+        },
+        {
+          "key": "C",
+          "text": "Aceptar solamente la documentación con firma electrónica"
+        },
+        {
+          "key": "D",
+          "text": "Aceptar la documentación con firma en la última página"
+        }
+      ],
+      "captureFileIds": [
+        "file_000000005cc08212af208767f224bf74"
+      ],
+      "transcriptionStatus": "TRANSCRIBED_FROM_VISIBLE_CAPTURE",
+      "answerKey": null,
+      "answerStatus": "NOT_VERIFIED",
+      "legalBasis": [],
+      "reviewerNotes": []
+    },
+    {
+      "id": "B2-P04",
+      "stem": "Una entidad requiere importar equipos especializados para análisis genético que no se producen en el país. Una vez publicada la verificación de producción nacional, la entidad debe gestionar la autorización de la licencia de importación. ¿Qué sistema debe utilizar para obtener dicha autorización?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Quipux"
+        },
+        {
+          "key": "B",
+          "text": "e-SIGEF"
+        },
+        {
+          "key": "C",
+          "text": "ECUAPASS"
+        },
+        {
+          "key": "D",
+          "text": "Portal de Contratación Pública"
+        }
+      ],
+      "captureFileIds": [
+        "file_000000000ca48212801a1ddd0797f643"
+      ],
+      "transcriptionStatus": "TRANSCRIBED_FROM_VISIBLE_CAPTURE",
+      "answerKey": null,
+      "answerStatus": "NOT_VERIFIED",
+      "legalBasis": [],
+      "reviewerNotes": []
+    },
+    {
+      "id": "B2-P05",
+      "stem": "Una inundación afectó a varios cantones de la provincia de Manabí, una entidad pública realiza una contratación de emergencia para adquirir bombas de agua a un proveedor extranjero. Durante el proceso se plantea omitir la presentación de garantías debido a la urgencia de la contratación. ¿Es procedente esta actuación?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Siempre que se cuente con la autorización de la Contraloría"
+        },
+        {
+          "key": "B",
+          "text": "Sí, por tratarse de una emergencia"
+        },
+        {
+          "key": "C",
+          "text": "Sí, por tratarse de un proveedor extranjero"
+        },
+        {
+          "key": "D",
+          "text": "No, excluye la presentación de garantías"
+        }
+      ],
+      "captureFileIds": [
+        "file_000000008cb4821298b1bf49e72fffa7"
+      ],
+      "transcriptionStatus": "TRANSCRIBED_FROM_VISIBLE_CAPTURE",
+      "answerKey": null,
+      "answerStatus": "NOT_VERIFIED",
+      "legalBasis": [],
+      "reviewerNotes": []
+    }
+  ]
+}
