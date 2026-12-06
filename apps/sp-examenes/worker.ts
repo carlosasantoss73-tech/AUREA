@@ -2,6 +2,7 @@ import PAGE from "./public/index.html";
 
 import { summarizePdfRetrieval } from "./pdf-retrieval.js";
 import { enforceEvidenceGate } from "./evidence-gate.js";
+import { createInstitutionalSourceUnavailableResponse, SP_EXAMENES_INSTITUTIONAL_SOURCE_ONLY } from "./institutional-source-policy.js";
 
 interface Env {
   GEMINI_API_KEY: string;
@@ -82,6 +83,12 @@ export default {
     }
     if (request.method !== "POST" || url.pathname !== "/api/answer") {
       return new Response("Not found", { status: 404 });
+    }
+
+    // Fail closed until the approved Bibliotecario/Knowledge OS read-only adapter is connected.
+    // This guard must remain before rate limiting, source retrieval, and every model-provider call.
+    if (SP_EXAMENES_INSTITUTIONAL_SOURCE_ONLY) {
+      return createInstitutionalSourceUnavailableResponse();
     }
     const clientIp = request.headers.get("CF-Connecting-IP") || "unknown";
     if (!allowPilotRequest(clientIp)) return Response.json({ error: "Límite temporal del piloto alcanzado. Espera unos minutos antes de intentar de nuevo." }, { status: 429 });
